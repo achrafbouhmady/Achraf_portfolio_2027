@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Achraf Bouhmady — Applied mathematics, control &amp; data science</title>
+<meta name="description" content="Achraf Bouhmady, postdoctoral researcher at UM6P (Africa Business School). Optimal control, Hamilton–Jacobi–Bellman equations, viability theory and data science.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Jost:ital,wght@0,300;0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.theme==='dark'||(!localStorage.theme&&matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.classList.add('dark')}catch(e){}</script>
+</head>
+<body>
+<div class="preloader" id="preloader"><span>AB</span></div>
+
+<header class="top" id="top-bar">
+  <a href="#home" class="mark" aria-label="Home">A<i>c</i>hraf<br>B<i>o</i>uhm<i>a</i>dy</a>
+  <nav class="menu" id="menu">
+    <a href="#about" class="roll">About</a>
+    <a href="#story" class="roll">My story</a>
+    <a href="#papers" class="roll">Publications</a>
+    <a href="#work" class="roll">Work</a>
+    <a href="#contact" class="roll">Contact</a>
+  </nav>
+  <div class="top-right">
+    <button class="theme" id="theme" aria-label="Toggle dark mode"><span></span></button>
+    <button class="burger" id="burger" aria-label="Menu">menu</button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <canvas id="field" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <p class="hello">hello, <em>my name is</em>
+      <svg class="arrow" viewBox="0 0 80 50" aria-hidden="true"><path d="M4 6c18 2 40 8 52 26M56 32l-2-12M56 32l-11-4"/></svg>
+    </p>
+    <h1 class="name split" data-split>Achraf<br>Bouhmady</h1>
+    <p class="lede">I work on decisions that have to <span class="hl">stay viable</span> over time: optimal control, Hamilton–Jacobi–Bellman equations and viability theory, with a soft spot for data and finance.</p>
+    <p class="now">Postdoc at <b>UM6P · Africa Business School</b>, Rabat.</p>
+    <div class="actions">
+      <a href="#papers" class="btn">Read my papers</a>
+      <a href="cv/BOUHMADY-Achraf-CV_EN.pdf" class="link-u">Download CV</a>
+    </div>
+  </div>
+  <figure class="me">
+    <div class="photo"><img src="assets/portrait.jpg" alt="Achraf Bouhmady" onerror="this.parentNode.classList.add('empty');this.remove()"></div>
+    <figcaption>that's me ↑</figcaption>
+  </figure>
+</section>
+
+<section class="block" id="about">
+  <div class="head"><h2 class="split" data-split>About</h2><span class="script">what I do</span></div>
+  <div class="about">
+    <p class="big">I’m an applied mathematician. I like problems where you have to choose what to do now knowing the future is uncertain, and where some states must never be reached.</p>
+    <div class="cols">
+      <div>
+        <h3>Control &amp; HJB</h3>
+        <p>Dynamic programming and Hamilton–Jacobi–Bellman equations, and the numerical schemes that actually solve them, for production policies and resource allocation.</p>
+      </div>
+      <div>
+        <h3>Viability under uncertainty</h3>
+        <p>Viability kernels and reachability: which states can be kept safe whatever the disturbance. Today applied to waste-to-energy systems and predictive maintenance.</p>
+      </div>
+      <div>
+        <h3>Data &amp; finance</h3>
+        <p>Machine learning for portfolio selection, AI in trading, mean field games. Training at MIT in data science, and a lot of MATLAB and Python.</p>
+      </div>
+    </div>
+    <p class="keywords"><span>keywords —</span> optimal control, HJB equations, viability theory, reachability, PDE control, predictive maintenance, reliability, mean field games, portfolio optimisation, SIR models, machine learning.</p>
+  </div>
+</section>
+
+<section class="block alt" id="story">
+  <div class="head"><h2 class="split" data-split>Resume</h2><span class="script">my story</span></div>
+  <div class="story">
+    <div>
+      <h3 class="col-title">Experience</h3>
+      <ol class="tl">
+        <li><span class="date">2026 – present</span><h4>Postdoctoral Researcher</h4><p class="at">UM6P, Africa Business School · Rabat</p><p>Probabilistic predictive maintenance: degradation under uncertainty and long-term reliability.</p></li>
+        <li><span class="date">2024 – 2025</span><h4>Scientific Researcher</h4><p class="at">INSA Rouen Normandie · France</p><p>Optimal control and numerical methods for HJB equations. Papers and conference talks.</p></li>
+        <li><span class="date">2022 – 2024</span><h4>Adjunct Lecturer, Statistics</h4><p class="at">FSJES Agdal · Rabat</p><p>Descriptive statistics, sampling and hypothesis testing for economics and management students.</p></li>
+        <li><span class="date">2021 – 2025</span><h4>Adjunct Lecturer, Mathematics &amp; Computing</h4><p class="at">Faculty of Sciences · Rabat</p><p>Mathematical and numerical analysis, with MATLAB for nonlinear problems.</p></li>
+      </ol>
+    </div>
+    <div>
+      <h3 class="col-title">Education</h3>
+      <ol class="tl">
+        <li><span class="date">2021 – 2026</span><h4>PhD, Control Theory &amp; Machine Learning</h4><p class="at">Mohammed V University · Rabat</p><p>Robust optimal control, viability theory, HJB equations, control of PDEs.</p></li>
+        <li><span class="date">Jun – Dec 2023</span><h4>Data Science &amp; Machine Learning</h4><p class="at">MIT (online program)</p><p>Data-driven decision making through projects and case studies.</p></li>
+        <li><span class="date">2010 – 2012</span><h4>Master, Mathematical Analysis &amp; Decision Making</h4><p class="at">Mohammed V University · Rabat</p><p>Analysis, modelling, optimisation and statistics.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="papers">
+  <div class="head"><h2 class="split" data-split>Publications</h2><span class="script">a few I’m proud of</span></div>
+  <ul class="papers">
+    <li><span class="y">2026</span><a href="https://www.sciencedirect.com/science/article/abs/pii/S0947358026000543">Hamilton–Jacobi reachability for viability analysis of constrained waste-to-energy systems under adversarial uncertainty</a><em>European Journal of Control</em></li>
+    <li><span class="y">2026</span><a href="http://www.iapress.org/index.php/soic/article/view/2529">Dynamic portfolio optimisation in Morocco’s stock market through machine-learning selection and complex mean-variance allocation</a><em>Statistics, Optimization &amp; Information Computing</em></li>
+    <li><span class="y">2025</span><a href="https://www.tandfonline.com/doi/full/10.1080/02331934.2025.2606328">Dynamic decision modeling for viable short and long term production policies: an HJB approach</a><em>Optimization</em></li>
+    <li><span class="y">2025</span><a href="https://link.springer.com/chapter/10.1007/978-3-032-14430-0_24">Artificial intelligence techniques in financial trading: a systematic literature review</a><em>ICAICS 2025, Springer</em></li>
+    <li><span class="y">soon</span><a href="https://periodicos.uem.br/ojs/index.php/BSocParanMat/article/view/79640">Optimal strategies for a controlled SIR model with dynamic reproduction number and economic feedback</a><em>Boletim da Sociedade Paranaense de Matemática</em></li>
+  </ul>
+  <p class="more">Everything else is on <a class="link-u" href="https://scholar.google.com/citations?user=Ea60nt8AAAAJ&amp;hl=en">Google Scholar</a> and <a class="link-u" href="https://www.researchgate.net/profile/Achraf-Bouhmady">ResearchGate</a>.</p>
+</section>
+
+<section class="block alt" id="work">
+  <div class="head"><h2 class="split" data-split>Work</h2><span class="script">projects &amp; cases</span></div>
+  <ul class="work">
+    <li><h4>Mean field games in finance</h4><p>Many interacting agents in a market, modelled with game theory and optimisation.</p><span class="kind">research</span></li>
+    <li><h4>Optimal pricing strategy</h4><p>Pricing and advertising as a control problem; equilibrium and competition.</p><span class="kind">control</span></li>
+    <li><h4>Nonlinear estimation</h4><p>Fitting nonlinear models where linear tools give up. MATLAB.</p><span class="kind">numerics</span></li>
+    <li><h4>FoodHub orders</h4><p>What drives restaurant demand on a food-delivery platform.</p><span class="kind">data</span></li>
+    <li><h4>Predicting potential customers</h4><p>EdTech leads: who is likely to convert, and why.</p><span class="kind">ML</span></li>
+    <li><h4>A portfolio AI can cite</h4><p>Short essay on making data work verifiable and reproducible.</p><span class="kind">writing</span></li>
+  </ul>
+</section>
+
+<section class="contact" id="contact">
+  <span class="script">say hi</span>
+  <h2 class="split" data-split>Let’s talk</h2>
+  <p>Collaborations, seminars, teaching or consulting in control and data science.</p>
+  <a class="mail" href="mailto:contact@abouhmady.info">contact@abouhmady.info</a>
+  <ul class="social">
+    <li><a class="roll" href="https://scholar.google.com/citations?user=Ea60nt8AAAAJ&amp;hl=en">Scholar</a></li>
+    <li><a class="roll" href="https://www.researchgate.net/profile/Achraf-Bouhmady">ResearchGate</a></li>
+    <li><a class="roll" href="https://www.linkedin.com/in/achrafbouhmady/">LinkedIn</a></li>
+    <li><a class="roll" href="https://twitter.com/bouhmady_achraf">X</a></li>
+  </ul>
+</section>
+</main>
+<footer class="foot"><span>© 2026 Achraf Bouhmady</span><span>made in Rabat</span></footer>
+
+<script src="main.js"></script>
+</body>
+</html>
