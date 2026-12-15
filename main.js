@@ -154,3 +154,121 @@ $('#theme').onclick = () => {
   new IntersectionObserver(e => run = e[0].isIntersecting).observe(c);
   if (reduce) { while (t < STEPS) step(); } else requestAnimationFrame(frame);
 })();
+
+// ---- Section backgrounds: one small sketch per section, each tied to a research theme ----
+(() => {
+  const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+  const TEAL = '#5fb3b3';
+  const scenes = {
+
+    // Resume: level sets of a time-dependent value function V(t,x,y), like slices of an HJB solution
+    levels(ctx, W, H) {
+      const G = W < 700 ? 34 : 60, rows = Math.ceil(G * H / W), cw = W / G, ch = H / rows;
+      const V = (x, y, t) => {
+        const a = x / W * 6, b = y / H * 6 * H / W;
+        return Math.sin(a + .35 * t) * Math.cos(b - .25 * t) + .6 * Math.sin(.7 * a - .9 * b + .2 * t) + .25 * Math.cos(1.8 * b + .15 * t);
+      };
+      const levels = [-1.2, -.7, -.2, .3, .8, 1.3];
+      return t => {
+        ctx.clearRect(0, 0, W, H);
+        const f = [];
+        for (let j = 0; j <= rows; j++) { f[j] = []; for (let i = 0; i <= G; i++) f[j][i] = V(i * cw, j * ch, t); }
+        levels.forEach((L, k) => {
+          ctx.beginPath();
+          for (let j = 0; j < rows; j++) for (let i = 0; i < G; i++) {
+            const v = [f[j][i], f[j][i + 1], f[j + 1][i + 1], f[j + 1][i]], x = i * cw, y = j * ch;
+            const pts = [], E = [[0, 1, x, y, x + cw, y], [1, 2, x + cw, y, x + cw, y + ch], [2, 3, x + cw, y + ch, x, y + ch], [3, 0, x, y + ch, x, y]];
+            for (const [a, b, x1, y1, x2, y2] of E) if ((v[a] - L) * (v[b] - L) < 0) { const r = (L - v[a]) / (v[b] - v[a]); pts.push([x1 + r * (x2 - x1), y1 + r * (y2 - y1)]); }
+            if (pts.length >= 2) { ctx.moveTo(pts[0][0], pts[0][1]); ctx.lineTo(pts[1][0], pts[1][1]); }
+            if (pts.length === 4) { ctx.moveTo(pts[2][0], pts[2][1]); ctx.lineTo(pts[3][0], pts[3][1]); }
+          }
+          ctx.strokeStyle = k === 3 ? css('--green') : css('--navy'); ctx.globalAlpha = k === 3 ? .35 : .09; ctx.lineWidth = k === 3 ? 1.4 : 1; ctx.stroke();
+        });
+        ctx.globalAlpha = 1;
+      };
+    },
+
+    // Publications: controlled SIR epidemic. S, I, R drawn over time; a vaccination control u(t) switches on when I is high.
+    sir(ctx, W, H) {
+      const mob = W < 700, h = mob ? 90 : 130, top = H - h - (mob ? 50 : 55), left = W * (mob ? .14 : .52), w = W * (mob ? .78 : .36);
+      let S, I, R, k, hist, u;
+      const reset = () => { S = .99; I = .01; R = 0; k = 0; hist = []; ctx.clearRect(0, 0, W, H); };
+      reset();
+      const beta = .3, gamma = .08, N = 520, dt = .22;
+      const X = i => left + i / N * w, Y = v => top + (1 - v) * h;
+      return () => {
+        if (k >= N) { if (k++ > N + 160) reset(); return; }
+        u = I > .06 ? .05 : 0;                     // bang-bang style control, as in budget-constrained epidemic control
+        const dS = -beta * S * I - u * S, dI = beta * S * I - gamma * I, dR = gamma * I + u * S;
+        const p = [S, I, R]; S += dt * dS; I += dt * dI; R += dt * dR; const q = [S, I, R];
+        const cols = [css('--navy'), css('--green'), TEAL];
+        q.forEach((v, n) => { ctx.beginPath(); ctx.moveTo(X(k), Y(p[n])); ctx.lineTo(X(k + 1), Y(v)); ctx.strokeStyle = cols[n]; ctx.globalAlpha = n === 1 ? .55 : .3; ctx.lineWidth = n === 1 ? 1.8 : 1.2; ctx.stroke(); });
+        if (u) { ctx.globalAlpha = .12; ctx.fillStyle = css('--green'); ctx.fillRect(X(k), top + h + 10, w / N + .5, 6); }
+        if (k === 0) { ctx.globalAlpha = .25; ctx.strokeStyle = css('--navy'); ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(left, top - 6); ctx.lineTo(left, top + h); ctx.lineTo(left + w, top + h); ctx.stroke();
+          ctx.globalAlpha = .45; ctx.font = '600 18px Caveat, cursive'; ctx.fillStyle = css('--navy'); ctx.fillText('S', left + 8, top + 14); ctx.fillStyle = css('--green'); ctx.fillText('I', left + 28, top + 14); ctx.fillStyle = TEAL; ctx.fillText('R', left + 44, top + 14);
+          ctx.fillStyle = css('--green'); ctx.fillText('u(t)', left - 30, top + h + 17); }
+        ctx.globalAlpha = 1; k++;
+      };
+    },
+
+    // Work: a mean field game, many small agents chase a moving target while avoiding crowds
+    mfg(ctx, W, H) {
+      const n = W < 700 ? 60 : 130, A = Array.from({ length: n }, (_, i) => ({ x: Math.random() * W, y: Math.random() * H, vx: 0, vy: 0, g: i % 2 }));
+      const cell = 60, grid = new Map();
+      return t => {
+        ctx.clearRect(0, 0, W, H);
+        const T = [[W * (.5 + .4 * Math.cos(t * .35)), H * (.5 + .35 * Math.sin(t * .47))], [W * (.5 + .4 * Math.cos(t * .29 + 2.4)), H * (.5 + .35 * Math.sin(t * .41 + 1.3))]];
+        grid.clear();
+        for (const a of A) { const key = (a.x / cell | 0) + ',' + (a.y / cell | 0); (grid.get(key) || grid.set(key, []).get(key)).push(a); }
+        for (const a of A) {
+          const [tx, ty] = T[a.g], dd = Math.hypot(tx - a.x, ty - a.y) + 1;
+          let fx = (tx - a.x) / dd * .09 + (Math.random() - .5) * .06, fy = (ty - a.y) / dd * .09 + (Math.random() - .5) * .06;
+          const gx = a.x / cell | 0, gy = a.y / cell | 0;
+          for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) for (const b of grid.get((gx + i) + ',' + (gy + j)) || []) {
+            if (b === a) continue; const dx = a.x - b.x, dy = a.y - b.y, d2 = dx * dx + dy * dy + 1;
+            if (d2 < 1600) { fx += dx / d2 * .9; fy += dy / d2 * .9; }
+          }
+          a.vx = (a.vx + fx) * .9; a.vy = (a.vy + fy) * .9; a.x += a.vx; a.y += a.vy;
+          ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(a.x - a.vx * 4, a.y - a.vy * 4);
+          ctx.strokeStyle = css('--navy'); ctx.globalAlpha = .2; ctx.lineWidth = 1.1; ctx.stroke();
+          ctx.beginPath(); ctx.arc(a.x, a.y, 1.8, 0, 6.283); ctx.fillStyle = a.g ? TEAL : css('--green'); ctx.globalAlpha = .45; ctx.fill();
+        }
+        T.forEach(([tx, ty], k) => { ctx.globalAlpha = .4; ctx.strokeStyle = k ? TEAL : css('--green'); ctx.lineWidth = 1.2; ctx.setLineDash([3, 4]); ctx.beginPath(); ctx.arc(tx, ty, 16, 0, 6.283); ctx.stroke(); });
+        ctx.setLineDash([]); ctx.globalAlpha = 1;
+      };
+    },
+
+    // Contact: phase portrait of a stable focus, trajectories spiral into the equilibrium (the email)
+    focus(ctx, W, H) {
+      const cx = W / 2, cy = H * .52, n = W < 700 ? 40 : 80, P = [];
+      const seed = p => { const a = Math.random() * 6.283, r = Math.max(W, H) * (.35 + Math.random() * .4); p.x = cx + r * Math.cos(a); p.y = cy + r * Math.sin(a); p.life = 0; return p; };
+      for (let i = 0; i < n; i++) { const p = seed({}); p.life = Math.random() * 400; P.push(p); }
+      return () => {
+        ctx.save(); ctx.globalCompositeOperation = 'destination-out'; ctx.fillStyle = 'rgba(0,0,0,.03)'; ctx.fillRect(0, 0, W, H); ctx.restore();
+        for (const p of P) {
+          const dx = p.x - cx, dy = (p.y - cy) * 1.6;
+          const vx = -.012 * dx - .03 * dy, vy = (.03 * dx - .012 * dy) / 1.6;
+          ctx.beginPath(); ctx.moveTo(p.x, p.y); p.x += vx; p.y += vy; ctx.lineTo(p.x, p.y);
+          ctx.strokeStyle = '#29a587'; ctx.globalAlpha = .35; ctx.lineWidth = 1; ctx.stroke();
+          if (++p.life > 420 || Math.hypot(dx, dy) < 4) seed(p);
+        }
+        ctx.globalAlpha = 1;
+      };
+    },
+  };
+
+  $$('canvas.bg').forEach(c => {
+    const ctx = c.getContext('2d'); let draw, W = 0, run = false, t = 0;
+    const setup = () => {
+      const d = Math.min(devicePixelRatio || 1, 2), w = c.clientWidth, h = c.clientHeight;
+      c.width = w * d; c.height = h * d; ctx.setTransform(d, 0, 0, d, 0, 0); W = w;
+      draw = scenes[c.dataset.bg](ctx, w, h);
+      if (reduce) for (let i = 0; i < 600; i++) { t += .016; draw(t); }
+    };
+    setup();
+    addEventListener('resize', () => { if (Math.abs(c.clientWidth - W) > 1) setup(); });
+    $('#theme').addEventListener('click', setup);
+    new IntersectionObserver(e => run = e[0].isIntersecting).observe(c);
+    if (!reduce) (function loop() { if (run) { t += .016; draw(t); } requestAnimationFrame(loop); })();
+  });
+})();
