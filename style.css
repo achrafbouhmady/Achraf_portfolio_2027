@@ -185,3 +185,9 @@ html.dark .contact{background:#0c161d;color:var(--ink)}
   .preloader{display:none}
   .arrow{animation:none;stroke-dashoffset:0}
 }
+
+/* About background: controlled price paths inside a viability tube */
+.has-bg{position:relative;overflow:hidden}
+.has-bg>*{position:relative;z-index:1}
+#market{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+@media(min-width:761px){.has-bg .cols>div{background:color-mix(in srgb,var(--bg) 78%,transparent);border-radius:6px}}
