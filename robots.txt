@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://achrafbouhmady.github.io/Achraf_portfolio_2027/sitemap.xml
