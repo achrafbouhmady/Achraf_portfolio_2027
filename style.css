@@ -218,14 +218,14 @@ canvas.bg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z
 .track{display:flex;align-items:center;gap:70px;width:max-content;animation:marquee 32s linear infinite}
 .marquee:hover .track{animation-play-state:paused}
 @keyframes marquee{to{transform:translateX(-50%)}}
-.logo{display:flex;align-items:center;height:96px;flex:none;opacity:.9;transition:filter .3s,opacity .3s,transform .3s}
+.logo{display:flex;align-items:center;height:130px;flex:none;opacity:.9;transition:filter .3s,opacity .3s,transform .3s}
 .logo:hover{opacity:1;transform:translateY(-2px)}
 .logo img{height:60px;width:auto;object-fit:contain}
-.l-um6p-abs img{height:32px}.l-mit img{height:42px}.l-fsr img{height:96px}.l-ibn-tofail img{height:72px}
+.l-um6p-abs img{height:32px}.l-mit img{height:42px}.l-fsr img{height:130px}.l-ibn-tofail img{height:100px}
 .logo .wm{display:none}
 .logo.txt .wm{display:flex;flex-direction:column;line-height:1.05;border-left:3px solid var(--green);padding-left:12px}
 .logo.txt .wm b{font:800 1.35rem var(--font);color:var(--ink);letter-spacing:.02em}
 .logo.txt .wm i{font:400 .78rem var(--font);color:var(--soft);font-style:normal}
 html.dark .logo:not(.l-um6p-abs) img{filter:brightness(0) invert(1)}
-@media(max-width:760px){.track{gap:44px;animation-duration:24s}.logo{height:68px}.logo img{height:46px}.l-um6p-abs img{height:24px}.l-mit img{height:30px}.l-fsr img{height:66px}.l-ibn-tofail img{height:54px}}
+@media(max-width:760px){.track{gap:44px;animation-duration:24s}.logo{height:92px}.logo img{height:46px}.l-um6p-abs img{height:24px}.l-mit img{height:30px}.l-fsr img{height:92px}.l-ibn-tofail img{height:74px}}
 @media(prefers-reduced-motion:reduce){.track{animation:none;flex-wrap:wrap;justify-content:center;width:auto}.track>.logo[aria-hidden]{display:none}}
