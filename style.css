@@ -77,7 +77,15 @@ html.dark .btn:hover{box-shadow:3px 3px 0 var(--ink)}
 .photo img{width:100%;height:100%;object-fit:cover}
 .photo.empty{display:grid;place-items:center}
 .photo.empty::before{content:"your photo here";font:600 1.4rem var(--hand);color:var(--soft)}
-.me figcaption{font:600 1.3rem var(--hand);color:var(--soft);margin-top:18px;transform:rotate(-3deg)}
+.me figcaption{margin:-60px -34px 0 auto;width:120px;position:relative;z-index:2}
+/* signature: each stroke draws like a pen once the name is in */
+.sig{width:100%;height:auto;overflow:visible}
+.sig path{fill:none;stroke:var(--navy);stroke-width:7.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+.sig circle{fill:var(--navy);transform-box:fill-box;transform-origin:center;transform:scale(0)}
+.signed .sig path{animation:sign var(--t) cubic-bezier(.45,.05,.55,.95) var(--d) forwards}
+.signed .sig circle{animation:dot .25s cubic-bezier(.3,1.6,.5,1) var(--d) forwards}
+@keyframes sign{to{stroke-dashoffset:0}}
+@keyframes dot{to{transform:scale(1)}}
 
 /* blocks */
 .block{padding:110px max(24px,calc((100% - 1130px)/2))}
@@ -159,7 +167,7 @@ html.dark .contact{background:#0c161d;color:var(--ink)}
   .hero{padding:104px 20px 60px;text-align:center;justify-items:center}
   .me{order:-1;justify-self:center}
   .photo{width:132px;aspect-ratio:1;border-radius:50%;transform:none;box-shadow:5px 5px 0 var(--green)}
-  .me figcaption{display:none}
+  .me figcaption{margin:-58px 0 0 calc(50% + 34px);width:72px}
   .hello{font-size:1.4rem}
   .arrow{display:none}
   .name{font-size:clamp(2.3rem,11.5vw,3.4rem);margin:4px 0 22px;text-shadow:-1.5px -1.5px 0 var(--navy),1.5px -1.5px 0 var(--navy),-1.5px 1.5px 0 var(--navy),1.5px 1.5px 0 var(--navy),0 -1.5px 0 var(--navy),0 1.5px 0 var(--navy),-1.5px 0 0 var(--navy),1.5px 0 0 var(--navy),4px 4px 0 var(--navy)}
@@ -190,6 +198,7 @@ html.dark .contact{background:#0c161d;color:var(--ink)}
   .split .c,.rv{opacity:1;transform:none;transition:none}
   .intro{display:none}
   .arrow{animation:none;stroke-dashoffset:0}
+  .sig path{stroke-dashoffset:0;animation:none!important}.sig circle{transform:none;animation:none!important}
 }
 
 /* About background: controlled price paths inside a viability tube */

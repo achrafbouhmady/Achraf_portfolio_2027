@@ -23,7 +23,7 @@ $$('.roll').forEach(el => split(el));
 
 // intro: handwritten name, then it flies into the header logo
 (async () => {
-  const intro = $('#intro'), showName = () => $('.name').classList.add('in');
+  const intro = $('#intro'), showName = () => { $('.name').classList.add('in'); setTimeout(() => $('.me').classList.add('signed'), 500); };
   if (!intro || document.documentElement.classList.contains('no-intro')) { intro && intro.remove(); showName(); return; }
   document.documentElement.style.overflow = 'hidden';
   try { await Promise.race([document.fonts.load('600 150px Caveat'), new Promise(r => setTimeout(r, 600))]); } catch (e) {}
