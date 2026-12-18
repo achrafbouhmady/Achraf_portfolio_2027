@@ -12,12 +12,18 @@ img{display:block;max-width:100%}
 button{font:inherit;background:none;border:0;color:inherit;cursor:pointer}
 ::selection{background:var(--green);color:#fff}
 
-/* preloader (skew wipe, like the old site) */
-.preloader{position:fixed;inset:0;z-index:100;background:var(--navy);display:grid;place-items:center;transition:transform 1s var(--ease)}
-html.dark .preloader{background:#0c161d}
-.preloader span{font:800 1.4rem var(--font);letter-spacing:.2em;color:var(--green)}
-.preloader.done{transform:translate3d(0,-100%,0) skew(0deg);animation:wipe 1s var(--ease) forwards}
-@keyframes wipe{0%{transform:translate3d(0,0,0) skew(-10deg,-10deg)}100%{transform:translate3d(0,-110%,0) skew(0)}}
+/* intro: the name writes itself by hand, then flies into the header logo (once per visit) */
+.intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:var(--bg);transition:background-color .4s var(--ease),opacity .3s linear}
+html.no-intro .intro{display:none}
+.intro svg{width:min(88vw,820px);overflow:visible;transition:transform .45s var(--ease)}
+.intro text{font:600 150px "Caveat",cursive;fill:transparent;stroke:var(--navy);stroke-width:1.6;stroke-linejoin:round}
+.intro tspan{stroke-dasharray:900;stroke-dashoffset:900}
+.intro.go tspan{animation:pen .45s cubic-bezier(.55,0,.35,1) forwards,ink .3s ease forwards;animation-delay:calc(var(--i)*32ms),calc(var(--i)*32ms + 300ms)}
+@keyframes pen{to{stroke-dashoffset:0}}
+@keyframes ink{to{fill:var(--green)}}
+.intro.up{background-color:transparent;pointer-events:none}
+.intro.up svg{transform:translate(var(--dx),var(--dy)) scale(var(--s))}
+.intro.out{opacity:0}
 
 /* header */
 .top{position:fixed;top:18px;left:0;right:0;margin:0 auto;z-index:40;width:min(1180px,calc(100% - 32px));display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 18px 12px 26px;background:var(--card);border-radius:18px;box-shadow:0 6px 30px -18px rgba(0,0,0,.35);transition:background .5s var(--ease)}
@@ -182,7 +188,7 @@ html.dark .contact{background:#0c161d;color:var(--ink)}
 }
 @media(prefers-reduced-motion:reduce){
   .split .c,.rv{opacity:1;transform:none;transition:none}
-  .preloader{display:none}
+  .intro{display:none}
   .arrow{animation:none;stroke-dashoffset:0}
 }
 

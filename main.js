@@ -21,11 +21,25 @@ function split(el, cls) {
 $$('[data-split]').forEach(el => split(el));
 $$('.roll').forEach(el => split(el));
 
-// preloader
-addEventListener('load', () => {
-  const p = $('#preloader');
-  setTimeout(() => { p.classList.add('done'); setTimeout(() => p.remove(), 1100); $('.name').classList.add('in'); }, reduce ? 0 : 450);
-});
+// intro: handwritten name, then it flies into the header logo
+(async () => {
+  const intro = $('#intro'), showName = () => $('.name').classList.add('in');
+  if (!intro || document.documentElement.classList.contains('no-intro')) { intro && intro.remove(); showName(); return; }
+  document.documentElement.style.overflow = 'hidden';
+  try { await Promise.race([document.fonts.load('600 150px Caveat'), new Promise(r => setTimeout(r, 600))]); } catch (e) {}
+  intro.classList.add('go');
+  const wait = ms => new Promise(r => setTimeout(r, ms));
+  await wait(820);
+  const svg = intro.querySelector('svg'), a = svg.getBoundingClientRect(), b = $('.mark').getBoundingClientRect();
+  svg.style.setProperty('--dx', (b.left + b.width / 2 - (a.left + a.width / 2)) + 'px');
+  svg.style.setProperty('--dy', (b.top + b.height / 2 - (a.top + a.height / 2)) + 'px');
+  svg.style.setProperty('--s', Math.min(.35, (b.width * 1.15) / a.width));
+  intro.classList.add('up');
+  document.documentElement.style.overflow = '';
+  showName();
+  await wait(380); intro.classList.add('out');
+  await wait(320); intro.remove();
+})();
 
 // reveal on scroll
 $$('.block .head ~ *, .papers li, .work li, .tl li, .contact p, .contact .mail').forEach(e => e.classList.add('rv'));
