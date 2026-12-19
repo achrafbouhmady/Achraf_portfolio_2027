@@ -157,7 +157,7 @@ html.dark .contact{background:#0c161d;color:var(--ink)}
   .burger::before{content:"";width:16px;height:10px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat;transition:.3s}
   .top.open .burger::before{background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat}
   .menu{order:3;width:100%;flex-direction:column;gap:0;max-height:0;overflow:hidden;font-size:1.05rem;transition:max-height .45s var(--ease),margin .45s var(--ease)}
-  .top.open .menu{max-height:320px;margin-top:8px}
+  .top.open .menu{max-height:380px;margin-top:8px}
   .menu a{flex-shrink:0;display:block;padding:13px 4px;border-top:1px solid var(--line);color:var(--ink)}
   .menu a .c::after{display:none}
   .menu a:hover .c{transform:none}
@@ -229,3 +229,33 @@ canvas.bg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z
 html.dark .logo:not(.l-um6p-abs) img{filter:brightness(0) invert(1)}
 @media(max-width:760px){.track{gap:44px;animation-duration:24s}.logo{height:92px}.logo img{height:46px}.l-um6p-abs img{height:24px}.l-mit img{height:30px}.l-fsr img{height:92px}.l-ibn-tofail img{height:74px}}
 @media(prefers-reduced-motion:reduce){.track{animation:none;flex-wrap:wrap;justify-content:center;width:auto}.track>.logo[aria-hidden]{display:none}}
+
+/* quantitative finance: one featured project card per research line */
+#quant .big{max-width:44ch}
+.qcard{display:grid;grid-template-columns:.9fr 1.1fr;background:var(--card);border:1.5px solid var(--ink);border-radius:14px;overflow:hidden;box-shadow:8px 8px 0 var(--green)}
+.qviz{background:var(--bg);border-right:1.5px solid var(--ink);display:flex;flex-direction:column;justify-content:center;padding:26px 22px 18px}
+.qviz svg{width:100%;height:190px;display:block}
+.qviz rect.r0{fill:#29a587;opacity:.1}.qviz rect.r1{fill:#f3c969;opacity:.28}.qviz rect.r2{fill:#d9624b;opacity:.3}
+html.dark .qviz rect.r0{opacity:.12}html.dark .qviz rect.r1{opacity:.16}html.dark .qviz rect.r2{opacity:.3}
+.qviz polyline{fill:none;stroke:var(--navy);stroke-width:1.6;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.qviz figcaption{display:flex;gap:16px;margin-top:12px;font:600 1.1rem var(--hand);color:var(--soft)}
+.qviz figcaption span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:1px}
+.qviz .k0::before{background:rgba(41,165,135,.45)}.qviz .k1::before{background:rgba(243,201,105,.8)}.qviz .k2::before{background:rgba(217,98,75,.7)}
+.qbody{padding:30px 34px 32px}
+.qmeta{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.status{font:500 .75rem var(--font);text-transform:uppercase;letter-spacing:.08em;color:#0c161d;background:#f3c969;padding:4px 11px;border-radius:20px}
+.status::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#0c161d;margin-right:7px;vertical-align:1px;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.25}}
+.qno{font:600 1.2rem var(--hand);color:var(--green)}
+.qbody h3{font:500 1.45rem/1.3 var(--font);margin-bottom:12px}
+.qq{color:var(--soft);font-size:.98rem}
+.qq b{color:var(--ink);font-weight:500}
+.qtags{margin-top:12px;font-size:.85rem;color:var(--soft);letter-spacing:.01em}
+.qlinks{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.qbtn{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border:1.5px dashed var(--line);border-radius:30px;font-size:.85rem;font-weight:500;color:var(--soft);cursor:not-allowed;user-select:none}
+.qbtn small{font:600 .95rem/1 var(--hand);color:var(--green)}
+.qnext{margin-top:40px;color:var(--soft);font-size:.95rem;max-width:80ch}
+.qnext span{font:600 1.2rem var(--hand);color:var(--green)}
+@media(max-width:900px){.qcard{grid-template-columns:1fr}.qviz{border-right:0;border-bottom:1.5px solid var(--ink)}.qviz svg{height:150px}}
+@media(max-width:760px){.qcard{box-shadow:5px 5px 0 var(--green)}.qbody{padding:22px 20px 24px}.qbody h3{font-size:1.2rem}.qviz{padding:18px 16px 12px}.qviz svg{height:120px}.qnext{margin-top:28px}}
+@media(prefers-reduced-motion:reduce){.status::before{animation:none}}
