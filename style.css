@@ -100,8 +100,6 @@ h4{font:500 1.12rem/1.35 var(--font)}
 .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:46px}
 .cols h3{padding-top:16px;border-top:2px solid var(--ink);margin-bottom:10px}
 .cols p{color:var(--soft);font-size:.98rem}
-.keywords{margin-top:56px;color:var(--soft);font-size:.95rem;max-width:80ch}
-.keywords span{font:600 1.2rem var(--hand);color:var(--green)}
 
 .story{display:grid;grid-template-columns:1fr 1fr;gap:70px}
 .col-title{font:600 1.6rem var(--hand);color:var(--soft);margin-bottom:22px}
@@ -126,7 +124,7 @@ h4{font:500 1.12rem/1.35 var(--font)}
 html.dark .contact{background:#0c161d;color:var(--ink)}
 .contact .script{font-size:2rem}
 .contact h2{font-size:clamp(3rem,9vw,6.5rem);text-transform:uppercase;font-weight:800;margin:10px 0 18px;color:var(--green);text-shadow:-2px -2px 0 #0c161d,2px -2px 0 #0c161d,-2px 2px 0 #0c161d,2px 2px 0 #0c161d,0px -2px 0 #0c161d,0px 2px 0 #0c161d,-2px 0px 0 #0c161d,2px 0px 0 #0c161d,6px 6px 0 #0c161d}
-.contact p{opacity:.75;max-width:46ch;margin:0 auto}
+.contact p{opacity:.75;max-width:60ch;margin:0 auto}
 .mail{display:inline-block;margin-top:30px;font-size:clamp(1.2rem,3vw,1.8rem);font-weight:500;border-bottom:2px solid var(--green);padding-bottom:4px}
 .mail:hover{color:var(--green)}
 .social{list-style:none;display:flex;justify-content:center;gap:30px;margin-top:40px;flex-wrap:wrap;font-weight:500}
@@ -174,7 +172,6 @@ html.dark .contact{background:#0c161d;color:var(--ink)}
   h2{font-size:2.1rem}
   .script{font-size:1.4rem}
   .big{font-size:1.2rem;margin-bottom:34px}
-  .keywords{margin-top:34px}
   .tl li{padding-bottom:24px}
   .papers li{grid-template-columns:1fr;padding:18px 0}
   .papers .y{grid-row:auto;margin-bottom:4px;font-size:1.25rem}
