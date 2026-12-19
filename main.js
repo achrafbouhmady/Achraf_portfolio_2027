@@ -54,13 +54,37 @@ const io2 = new IntersectionObserver(es => es.forEach(e => {
 $$('main section[id]').forEach(s => io2.observe(s));
 
 // mobile menu + theme
-const bar = $('#top-bar');
-$('#burger').onclick = () => { bar.classList.toggle('open'); $('#burger').textContent = bar.classList.contains('open') ? 'close' : 'menu'; };
-links.forEach(a => a.addEventListener('click', () => { bar.classList.remove('open'); $('#burger').textContent = 'menu'; }));
+const bar = $('#top-bar'), burger = $('#burger');
+const setMenu = open => { bar.classList.toggle('open', open); burger.setAttribute('aria-expanded', open); burger.textContent = open ? 'close' : 'menu'; };
+burger.onclick = () => setMenu(!bar.classList.contains('open'));
+links.forEach(a => a.addEventListener('click', () => setMenu(false)));
+
+// Color scheme: follows the system by default; the toggle stores an override only when it
+// differs from the system preference, and <meta name="color-scheme"> mirrors the choice
+// (Modern Web Guidance: dark-mode-toggle).
+const sysDark = matchMedia('(prefers-color-scheme: dark)');
+const stored = () => { try { const t = localStorage.theme; return t === 'dark' || t === 'light' ? t : null; } catch (e) { return null; } };
+function applyScheme() {
+  const t = stored(), dark = t ? t === 'dark' : sysDark.matches, root = document.documentElement;
+  const changed = root.classList.contains('dark') !== dark;
+  root.classList.toggle('dark', dark);
+  $('meta[name="color-scheme"]').content = t || 'light dark';
+  $('meta[name="theme-color"]').content = dark ? '#13202a' : '#f0ebe3';
+  $('#theme').setAttribute('aria-pressed', dark);
+  if (changed) document.dispatchEvent(new Event('schemechange'));
+}
 $('#theme').onclick = () => {
-  const d = document.documentElement.classList.toggle('dark');
-  try { localStorage.theme = d ? 'dark' : 'light'; } catch (e) {}
+  const target = document.documentElement.classList.contains('dark') ? 'light' : 'dark';
+  try {
+    if ((target === 'dark') === sysDark.matches) localStorage.removeItem('theme'); else localStorage.theme = target;
+  } catch (e) {}
+  document.documentElement.classList.toggle('dark', target === 'dark');
+  document.dispatchEvent(new Event('schemechange'));
+  applyScheme();
 };
+sysDark.addEventListener('change', applyScheme);
+addEventListener('storage', e => { if (e.key === 'theme' || e.key === null) applyScheme(); });
+applyScheme();
 
 // hero background: a few trajectories of a controlled system that stay inside a (wobbly) viability set.
 // Drawn like pencil lines, slowly, so it reads as a sketch and not as a screensaver.
@@ -101,7 +125,7 @@ $('#theme').onclick = () => {
   function fade() { ctx.save(); ctx.globalCompositeOperation = 'destination-out'; ctx.fillStyle = 'rgba(0,0,0,.012)'; ctx.fillRect(0, 0, W, H); ctx.restore(); }
   function frame() { if (run) { if (++n % 2 === 0) fade(); step(); drawKernel(); } requestAnimationFrame(frame); }
   size(); for (let i = 0; i < 30; i++) drawKernel(); addEventListener('resize', () => { size(); drawKernel(); });
-  $('#theme').addEventListener('click', () => { ctx.clearRect(0, 0, W, H); drawKernel(); });
+  document.addEventListener('schemechange', () => { ctx.clearRect(0, 0, W, H); drawKernel(); });
   new IntersectionObserver(e => run = e[0].isIntersecting).observe(c);
   if (reduce) { for (let i = 0; i < 600; i++) step(); } else frame();
 })();
@@ -164,7 +188,7 @@ $('#theme').onclick = () => {
   size(); reset();
   let lastW = innerWidth;
   addEventListener('resize', () => { if (innerWidth === lastW) return; lastW = innerWidth; size(); redo(); });
-  $('#theme').addEventListener('click', redo);
+  document.addEventListener('schemechange', redo);
   new IntersectionObserver(e => run = e[0].isIntersecting).observe(c);
   if (reduce) { while (t < STEPS) step(); } else requestAnimationFrame(frame);
 })();
@@ -278,7 +302,7 @@ $('#theme').onclick = () => {
     };
     setup();
     addEventListener('resize', () => { if (Math.abs(c.clientWidth - W) > 1) setup(); });
-    $('#theme').addEventListener('click', setup);
+    document.addEventListener('schemechange', setup);
     new IntersectionObserver(e => run = e[0].isIntersecting).observe(c);
     if (!reduce) (function loop() { if (run) { t += .016; draw(t); } requestAnimationFrame(loop); })();
   });
