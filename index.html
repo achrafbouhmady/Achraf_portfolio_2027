@@ -21,7 +21,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Achraf Bouhmady", "url": "https://achrafbouhmady.github.io/", "image": "https://achrafbouhmady.github.io/assets/portrait.jpg", "jobTitle": "Postdoctoral Researcher in Applied Mathematics", "worksFor": {"@type": "Organization", "name": "Africa Business School, Université Mohammed VI Polytechnique (UM6P)"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "Mohammed V University, Rabat"}, "email": "mailto:achraf.bouhmady@um6p.ma", "knowsAbout": ["Optimal control", "Hamilton–Jacobi–Bellman equations", "Viability theory", "Reachability analysis", "Predictive maintenance", "Quantitative finance", "Data science"], "sameAs": ["https://scholar.google.com/citations?user=Ea60nt8AAAAJ", "https://www.researchgate.net/profile/Achraf-Bouhmady", "https://www.linkedin.com/in/achrafbouhmady/", "https://twitter.com/bouhmady_achraf"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Jost:ital,wght@0,300;0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=15">
+<link rel="stylesheet" href="style.css?v=16">
 <script>try{if(sessionStorage.introSeen||matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('no-intro');sessionStorage.introSeen=1}catch(e){}</script>
 <script>try{if(localStorage.theme==='dark'||(!localStorage.theme&&matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.classList.add('dark')}catch(e){}</script>
 </head>
@@ -34,6 +34,7 @@
     <a href="#about" class="roll">About</a>
     <a href="#story" class="roll">My story</a>
     <a href="#papers" class="roll">Publications</a>
+    <a href="#quant" class="roll">Quant finance</a>
     <a href="#work" class="roll">Work</a>
     <a href="#contact" class="roll">Contact</a>
   </nav>
@@ -130,7 +131,29 @@
   <p class="more">Everything else is on <a class="link-u" href="https://scholar.google.com/citations?user=Ea60nt8AAAAJ&amp;hl=en">Google Scholar</a> and <a class="link-u" href="https://www.researchgate.net/profile/Achraf-Bouhmady">ResearchGate</a>.</p>
 </section>
 
-<section class="block alt has-bg" id="work">
+<section class="block alt has-bg" id="quant">
+  <canvas class="bg" data-bg="regimes" aria-hidden="true"></canvas>
+  <div class="head"><h2 class="split" data-split>Quantitative finance</h2><span class="script">research in progress</span></div>
+  <p class="big">I build stochastic models, optimisation algorithms and numerical methods for <span class="hl">financial decisions under uncertainty</span>: hidden states, optimal control and risk constraints that must hold.</p>
+  <article class="qcard">
+    <figure class="qviz" aria-hidden="true"><svg viewBox="0 0 360 120" preserveAspectRatio="none"><rect class="r0" x="0.0" y="0" width="20.1" height="120"/><rect class="r1" x="20.1" y="0" width="36.2" height="120"/><rect class="r0" x="56.3" y="0" width="86.5" height="120"/><rect class="r1" x="142.8" y="0" width="10.1" height="120"/><rect class="r0" x="152.8" y="0" width="6.0" height="120"/><rect class="r1" x="158.9" y="0" width="12.1" height="120"/><rect class="r2" x="170.9" y="0" width="8.0" height="120"/><rect class="r0" x="179.0" y="0" width="8.0" height="120"/><rect class="r1" x="187.0" y="0" width="40.2" height="120"/><rect class="r0" x="227.3" y="0" width="2.0" height="120"/><rect class="r1" x="229.3" y="0" width="28.2" height="120"/><rect class="r0" x="257.4" y="0" width="70.4" height="120"/><rect class="r1" x="327.8" y="0" width="6.0" height="120"/><rect class="r0" x="333.9" y="0" width="28.2" height="120"/><polyline points="0.0,112.0 2.0,107.4 4.0,107.5 6.0,105.9 8.0,106.4 10.1,105.2 12.1,103.8 14.1,104.6 16.1,99.8 18.1,100.5 20.1,85.6 22.1,81.2 24.1,76.2 26.1,71.6 28.2,81.4 30.2,86.9 32.2,84.4 34.2,83.3 36.2,89.4 38.2,86.4 40.2,90.7 42.2,77.4 44.2,86.0 46.3,90.3 48.3,95.5 50.3,74.1 52.3,73.9 54.3,78.4 56.3,80.6 58.3,84.9 60.3,86.2 62.3,80.8 64.4,86.3 66.4,83.9 68.4,83.8 70.4,84.2 72.4,77.3 74.4,76.9 76.4,76.5 78.4,76.5 80.4,75.0 82.5,73.5 84.5,72.8 86.5,68.8 88.5,72.1 90.5,70.1 92.5,67.7 94.5,69.0 96.5,62.0 98.5,67.0 100.6,66.0 102.6,62.9 104.6,62.3 106.6,61.3 108.6,68.2 110.6,70.9 112.6,74.0 114.6,76.7 116.6,74.8 118.7,80.8 120.7,81.4 122.7,79.8 124.7,77.1 126.7,75.4 128.7,74.7 130.7,74.0 132.7,73.8 134.7,72.6 136.8,70.4 138.8,67.6 140.8,62.3 142.8,51.6 144.8,54.9 146.8,54.6 148.8,56.0 150.8,41.3 152.8,36.7 154.9,37.3 156.9,32.5 158.9,30.9 160.9,32.9 162.9,38.7 164.9,37.4 166.9,46.9 168.9,44.5 170.9,16.5 173.0,8.0 175.0,39.4 177.0,57.3 179.0,57.0 181.0,56.8 183.0,53.6 185.0,60.4 187.0,54.4 189.1,58.0 191.1,53.9 193.1,50.7 195.1,40.2 197.1,51.5 199.1,50.1 201.1,59.2 203.1,73.8 205.1,78.7 207.2,78.0 209.2,71.4 211.2,91.3 213.2,79.4 215.2,83.6 217.2,73.6 219.2,59.8 221.2,49.6 223.2,69.1 225.3,73.1 227.3,73.0 229.3,78.6 231.3,86.4 233.3,76.2 235.3,86.8 237.3,88.4 239.3,82.7 241.3,86.4 243.4,84.4 245.4,94.4 247.4,91.7 249.4,83.6 251.4,88.2 253.4,79.8 255.4,78.8 257.4,77.5 259.4,78.8 261.5,80.9 263.5,81.3 265.5,80.3 267.5,81.2 269.5,81.5 271.5,75.1 273.5,74.0 275.5,80.7 277.5,84.1 279.6,83.5 281.6,86.6 283.6,86.7 285.6,80.3 287.6,85.3 289.6,78.6 291.6,80.1 293.6,80.7 295.6,79.6 297.7,81.7 299.7,86.2 301.7,86.6 303.7,90.7 305.7,87.7 307.7,87.6 309.7,97.0 311.7,95.6 313.7,98.6 315.8,96.2 317.8,97.8 319.8,92.2 321.8,92.1 323.8,91.2 325.8,91.8 327.8,92.0 329.8,88.4 331.8,89.0 333.9,87.9 335.9,89.8 337.9,83.9 339.9,86.5 341.9,82.0 343.9,83.4 345.9,78.0 347.9,75.5 349.9,70.4 352.0,71.5 354.0,70.1 356.0,70.4 358.0,72.0 360.0,67.7"/></svg><figcaption><span class="k0">calm</span><span class="k1">turbulent</span><span class="k2">crisis</span></figcaption></figure>
+    <div class="qbody">
+      <p class="qmeta"><span class="status">In progress</span><span class="qno">project 01</span></p>
+      <h3>Market Regime Detection with Hidden Markov Models</h3>
+      <p class="qq"><b>Research question.</b> Can we detect hidden market regimes in real time, using only information available at each date, and adapt portfolio allocation to reduce risk after transaction costs?</p>
+      <p class="qtags">Gaussian &amp; Student-t HMM · filtered probabilities · walk-forward backtests · Python</p>
+      <div class="qlinks" aria-label="Project resources, coming soon">
+        <span class="qbtn" aria-disabled="true">Overview<small>soon</small></span>
+        <span class="qbtn" aria-disabled="true">GitHub<small>soon</small></span>
+        <span class="qbtn" aria-disabled="true">Demo<small>soon</small></span>
+        <span class="qbtn" aria-disabled="true">Report<small>soon</small></span>
+      </div>
+    </div>
+  </article>
+  <p class="qnext"><span>next on the bench —</span> optimal execution under regime switching (HJB), and portfolios kept inside a viability kernel for drawdown control.</p>
+</section>
+
+<section class="block has-bg" id="work">
   <canvas class="bg" data-bg="mfg" aria-hidden="true"></canvas>
   <div class="head"><h2 class="split" data-split>Work</h2><span class="script">projects &amp; cases</span></div>
   <ul class="work">
@@ -159,6 +182,6 @@
 </main>
 <footer class="foot"><span>© 2026 Achraf Bouhmady</span><span>made in Rabat</span></footer>
 
-<script src="main.js?v=15"></script>
+<script src="main.js?v=16"></script>
 </body>
 </html>

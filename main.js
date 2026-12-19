@@ -252,6 +252,30 @@ $('#theme').onclick = () => {
       };
     },
 
+    // Quant finance: a price path drawn live, its background shaded by the hidden regime driving it (calm / turbulent / crisis)
+    regimes(ctx, W, H) {
+      const P = [[.985, .012, .003], [.03, .955, .015], [.03, .06, .91]], MU = [-.25, .05, .9], SD = [1.1, 2.6, 5.2];
+      const COL = ['#29a587', '#f3c969', '#d9624b'], dx = W < 700 ? 2.2 : 1.6;
+      let x, y, z, fade;
+      const reset = () => { x = 0; y = H * (.45 + Math.random() * .2); z = 0; fade = 0; ctx.clearRect(0, 0, W, H); };
+      reset();
+      return () => {
+        if (fade > 50) { fade = reduce ? fade : fade - 1; return; }
+        if (fade) { ctx.save(); ctx.globalCompositeOperation = 'destination-out'; ctx.fillStyle = 'rgba(0,0,0,.08)'; ctx.fillRect(0, 0, W, H); ctx.restore(); if (--fade === 0) reset(); return; }
+        for (let k = 0; k < 2 && x < W; k++) {
+          let r = Math.random(), j = 0; while (j < 2 && (r -= P[z][j]) > 0) j++; z = j;
+          let g = 0; for (let i = 0; i < 6; i++) g += Math.random(); g -= 3;
+          let y1 = y + MU[z] + SD[z] * g * .8; if (y1 < H * .12 || y1 > H * .9) y1 = y - (y1 - y);
+          ctx.globalAlpha = z ? .055 : .025; ctx.fillStyle = COL[z]; ctx.fillRect(x, 0, dx + .5, H);
+          ctx.globalAlpha = .45; ctx.strokeStyle = css('--navy'); ctx.lineWidth = 1.1;
+          ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + dx, y1); ctx.stroke();
+          x += dx; y = y1;
+        }
+        ctx.globalAlpha = 1;
+        if (x >= W && !fade) fade = 230;
+      };
+    },
+
     // Contact: phase portrait of a stable focus, trajectories spiral into the equilibrium (the email)
     focus(ctx, W, H) {
       const cx = W / 2, cy = H * .52, n = W < 700 ? 40 : 80, P = [];
