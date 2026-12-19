@@ -21,7 +21,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Achraf Bouhmady", "url": "https://achrafbouhmady.github.io/", "image": "https://achrafbouhmady.github.io/assets/portrait.jpg", "jobTitle": "Postdoctoral Researcher in Applied Mathematics", "worksFor": {"@type": "Organization", "name": "Africa Business School, Université Mohammed VI Polytechnique (UM6P)"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "Mohammed V University, Rabat"}, "email": "mailto:achraf.bouhmady@um6p.ma", "knowsAbout": ["Optimal control", "Hamilton–Jacobi–Bellman equations", "Viability theory", "Reachability analysis", "Predictive maintenance", "Quantitative finance", "Data science"], "sameAs": ["https://scholar.google.com/citations?user=Ea60nt8AAAAJ", "https://www.researchgate.net/profile/Achraf-Bouhmady", "https://www.linkedin.com/in/achrafbouhmady/", "https://twitter.com/bouhmady_achraf"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Jost:ital,wght@0,300;0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=16">
+<link rel="stylesheet" href="style.css?v=17">
 <script>try{if(sessionStorage.introSeen||matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('no-intro');sessionStorage.introSeen=1}catch(e){}</script>
 <script>try{if(localStorage.theme==='dark'||(!localStorage.theme&&matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.classList.add('dark')}catch(e){}</script>
 </head>
@@ -31,11 +31,10 @@
 <header class="top" id="top-bar">
   <a href="#home" class="mark" aria-label="Home">A<i>c</i>hraf<br>B<i>o</i>uhm<i>a</i>dy</a>
   <nav class="menu" id="menu">
-    <a href="#about" class="roll">About</a>
-    <a href="#story" class="roll">My story</a>
+    <a href="#research" class="roll">Research</a>
+    <a href="#projects" class="roll">Quant projects</a>
     <a href="#papers" class="roll">Publications</a>
-    <a href="#quant" class="roll">Quant finance</a>
-    <a href="#work" class="roll">Work</a>
+    <a href="#story" class="roll">CV</a>
     <a href="#contact" class="roll">Contact</a>
   </nav>
   <div class="top-right">
@@ -52,12 +51,14 @@
       <svg class="arrow" viewBox="0 0 80 50" aria-hidden="true"><path d="M4 6c18 2 40 8 52 26M56 32l-2-12M56 32l-11-4"/></svg>
     </p>
     <h1 class="name split" data-split>Achraf<br>Bouhmady</h1>
-    <p class="lede">I work on decisions that have to <span class="hl">stay viable</span> over time: optimal control, Hamilton–Jacobi–Bellman equations and viability theory, with a soft spot for data and finance.</p>
-    <p class="now">Postdoc at <a class="link-u" href="https://abs.um6p.ma/" target="_blank" rel="noopener"><b>UM6P · Africa Business School</b></a>, Rabat.</p>
+    <p class="lede">Applied mathematician and <span class="hl">quantitative researcher</span>. I build stochastic control, HJB and viability methods for decisions under uncertainty, from industrial systems to financial markets.</p>
+    <p class="now">PhD in applied mathematics · Postdoc at <a class="link-u" href="https://abs.um6p.ma/" target="_blank" rel="noopener"><b>UM6P · Africa Business School</b></a>, Rabat.</p>
     <div class="actions">
-      <a href="#papers" class="btn">Read my papers</a>
-      <a href="cv/CV_Achraf_Bouhmady.pdf" class="link-u" target="_blank" rel="noopener">Download CV</a>
+      <a href="#projects" class="btn">Quant projects</a>
+      <a href="#papers" class="link-u">Papers</a>
+      <a href="cv/CV_Achraf_Bouhmady.pdf" class="link-u" target="_blank" rel="noopener">CV</a>
     </div>
+    <ul class="profiles" aria-label="Profiles"><li><a href="https://scholar.google.com/citations?user=Ea60nt8AAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zm-6 9.2v3.6L12 19l6-3.2v-3.6L12 15.5l-6-3.3z"/></svg></a></li><li><a href="https://orcid.org/0000-0001-7307-2687" target="_blank" rel="noopener" aria-label="ORCID" title="ORCID"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zM8.2 17.3H6.6V7.9h1.6v9.4zM7.4 6.9a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm3 10.4V7.9h3.4c3.2 0 4.6 2.3 4.6 4.7 0 2.6-2 4.7-4.6 4.7h-3.4zm1.6-1.5h1.6c2.3 0 3.3-1.4 3.3-3.2 0-1.5-.9-3.2-3.2-3.2H12v6.4z"/></svg></a></li><li><a href="https://github.com/achrafbouhmady" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5a10.5 10.5 0 0 0-3.3 20.5c.5.1.7-.2.7-.5v-1.9c-2.9.6-3.5-1.2-3.5-1.2-.5-1.2-1.2-1.6-1.2-1.6-1-.7.1-.6.1-.6 1 .1 1.6 1.1 1.6 1.1.9 1.6 2.5 1.2 3.1.9.1-.7.4-1.2.7-1.4-2.3-.3-4.8-1.2-4.8-5.2 0-1.1.4-2.1 1.1-2.8-.1-.3-.5-1.4.1-2.8 0 0 .9-.3 2.9 1.1a10 10 0 0 1 5.2 0c2-1.4 2.9-1.1 2.9-1.1.6 1.4.2 2.5.1 2.8.7.8 1.1 1.7 1.1 2.8 0 4-2.5 4.9-4.8 5.2.4.3.7 1 .7 2v2.9c0 .3.2.6.7.5A10.5 10.5 0 0 0 12 1.5z"/></svg></a></li><li><a href="https://www.linkedin.com/in/achrafbouhmady/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 2H3.6C2.7 2 2 2.7 2 3.6v16.8c0 .9.7 1.6 1.6 1.6h16.8c.9 0 1.6-.7 1.6-1.6V3.6c0-.9-.7-1.6-1.6-1.6zM8 19H5V9.5h3V19zM6.5 8.2a1.7 1.7 0 1 1 0-3.5 1.7 1.7 0 0 1 0 3.5zM19 19h-3v-4.6c0-1.1 0-2.5-1.5-2.5s-1.8 1.2-1.8 2.4V19h-3V9.5h2.9v1.3c.4-.8 1.4-1.5 2.9-1.5 3.1 0 3.6 2 3.6 4.7V19z"/></svg></a></li></ul>
   </div>
   <figure class="me">
     <div class="photo"><img src="assets/portrait.jpg" alt="Achraf Bouhmady" onerror="this.parentNode.classList.add('empty');this.remove()"></div>
@@ -70,9 +71,9 @@
   <div class="marquee"><div class="track"><a class="logo l-um6p-abs" href="https://abs.um6p.ma/" target="_blank" rel="noopener"><img src="assets/logos/um6p-abs.png" alt="UM6P Africa Business School" loading="lazy" onerror="this.parentNode.classList.add('txt');this.remove()"><span class="wm"><b>UM6P</b><i>Africa Business School</i></span></a><a class="logo l-mit" href="https://www.mit.edu/" target="_blank" rel="noopener"><img src="assets/logos/mit.png" alt="MIT Massachusetts Institute of Technology" loading="lazy" onerror="this.parentNode.classList.add('txt');this.remove()"><span class="wm"><b>MIT</b><i>Massachusetts Institute of Technology</i></span></a><a class="logo l-fsr" href="https://www.fsr.ac.ma/" target="_blank" rel="noopener"><img src="assets/logos/fsr.png" alt="FSR Faculté des Sciences de Rabat" loading="lazy" onerror="this.parentNode.classList.add('txt');this.remove()"><span class="wm"><b>FSR</b><i>Faculté des Sciences de Rabat</i></span></a><a class="logo l-ibn-tofail" href="https://www.uit.ac.ma/" target="_blank" rel="noopener"><img src="assets/logos/ibn-tofail.png" alt="Université Ibn Tofail Kénitra" loading="lazy" onerror="this.parentNode.classList.add('txt');this.remove()"><span class="wm"><b>Université Ibn Tofail</b><i>Kénitra</i></span></a><a class="logo l-um6p-abs" href="https://abs.um6p.ma/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="assets/logos/um6p-abs.png" alt="UM6P Africa Business School" loading="lazy" onerror="this.parentNode.classList.add('txt');this.remove()"><span class="wm"><b>UM6P</b><i>Africa Business School</i></span></a><a class="logo l-mit" href="https://www.mit.edu/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="assets/logos/mit.png" alt="MIT Massachusetts Institute of Technology" loading="lazy" onerror="this.parentNode.classList.add('txt');this.remove()"><span class="wm"><b>MIT</b><i>Massachusetts Institute of Technology</i></span></a><a class="logo l-fsr" href="https://www.fsr.ac.ma/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="assets/logos/fsr.png" alt="FSR Faculté des Sciences de Rabat" loading="lazy" onerror="this.parentNode.classList.add('txt');this.remove()"><span class="wm"><b>FSR</b><i>Faculté des Sciences de Rabat</i></span></a><a class="logo l-ibn-tofail" href="https://www.uit.ac.ma/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="assets/logos/ibn-tofail.png" alt="Université Ibn Tofail Kénitra" loading="lazy" onerror="this.parentNode.classList.add('txt');this.remove()"><span class="wm"><b>Université Ibn Tofail</b><i>Kénitra</i></span></a><a class="logo l-um6p-abs" href="https://abs.um6p.ma/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="assets/logos/um6p-abs.png" alt="UM6P Africa Business School" loading="lazy" onerror="this.parentNode.classList.add('txt');this.remove()"><span class="wm"><b>UM6P</b><i>Africa Business School</i></span></a><a class="logo l-mit" href="https://www.mit.edu/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="assets/logos/mit.png" alt="MIT Massachusetts Institute of Technology" loading="lazy" onerror="this.parentNode.classList.add('txt');this.remove()"><span class="wm"><b>MIT</b><i>Massachusetts Institute of Technology</i></span></a><a class="logo l-fsr" href="https://www.fsr.ac.ma/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="assets/logos/fsr.png" alt="FSR Faculté des Sciences de Rabat" loading="lazy" onerror="this.parentNode.classList.add('txt');this.remove()"><span class="wm"><b>FSR</b><i>Faculté des Sciences de Rabat</i></span></a><a class="logo l-ibn-tofail" href="https://www.uit.ac.ma/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="assets/logos/ibn-tofail.png" alt="Université Ibn Tofail Kénitra" loading="lazy" onerror="this.parentNode.classList.add('txt');this.remove()"><span class="wm"><b>Université Ibn Tofail</b><i>Kénitra</i></span></a><a class="logo l-um6p-abs" href="https://abs.um6p.ma/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="assets/logos/um6p-abs.png" alt="UM6P Africa Business School" loading="lazy" onerror="this.parentNode.classList.add('txt');this.remove()"><span class="wm"><b>UM6P</b><i>Africa Business School</i></span></a><a class="logo l-mit" href="https://www.mit.edu/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="assets/logos/mit.png" alt="MIT Massachusetts Institute of Technology" loading="lazy" onerror="this.parentNode.classList.add('txt');this.remove()"><span class="wm"><b>MIT</b><i>Massachusetts Institute of Technology</i></span></a><a class="logo l-fsr" href="https://www.fsr.ac.ma/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="assets/logos/fsr.png" alt="FSR Faculté des Sciences de Rabat" loading="lazy" onerror="this.parentNode.classList.add('txt');this.remove()"><span class="wm"><b>FSR</b><i>Faculté des Sciences de Rabat</i></span></a><a class="logo l-ibn-tofail" href="https://www.uit.ac.ma/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="assets/logos/ibn-tofail.png" alt="Université Ibn Tofail Kénitra" loading="lazy" onerror="this.parentNode.classList.add('txt');this.remove()"><span class="wm"><b>Université Ibn Tofail</b><i>Kénitra</i></span></a></div></div>
 </section>
 
-<section class="block has-bg" id="about">
+<section class="block has-bg" id="research">
   <canvas id="market" aria-hidden="true"></canvas>
-  <div class="head"><h2 class="split" data-split>About</h2><span class="script">what I do</span></div>
+  <div class="head"><h2 class="split" data-split>Research</h2><span class="script">what I do</span></div>
   <div class="about">
     <p class="big">I’m an applied mathematician. I like problems where you have to choose what to do now knowing the future is uncertain, and where some states must never be reached.</p>
     <div class="cols">
@@ -93,9 +94,77 @@
   </div>
 </section>
 
+
+
+<section class="block alt has-bg" id="projects">
+  <canvas class="bg" data-bg="regimes" aria-hidden="true"></canvas>
+  <div class="head"><h2 class="split" data-split>Quant projects</h2><span class="script">research in code</span></div>
+  <p class="big">I build stochastic models, optimisation algorithms and numerical methods for <span class="hl">financial decisions under uncertainty</span>: hidden states, optimal control and risk constraints that must hold.</p>
+  <article class="qcard">
+    <figure class="qviz" aria-hidden="true"><svg viewBox="0 0 360 120" preserveAspectRatio="none"><rect class="r0" x="0.0" y="0" width="20.1" height="120"/><rect class="r1" x="20.1" y="0" width="36.2" height="120"/><rect class="r0" x="56.3" y="0" width="86.5" height="120"/><rect class="r1" x="142.8" y="0" width="10.1" height="120"/><rect class="r0" x="152.8" y="0" width="6.0" height="120"/><rect class="r1" x="158.9" y="0" width="12.1" height="120"/><rect class="r2" x="170.9" y="0" width="8.0" height="120"/><rect class="r0" x="179.0" y="0" width="8.0" height="120"/><rect class="r1" x="187.0" y="0" width="40.2" height="120"/><rect class="r0" x="227.3" y="0" width="2.0" height="120"/><rect class="r1" x="229.3" y="0" width="28.2" height="120"/><rect class="r0" x="257.4" y="0" width="70.4" height="120"/><rect class="r1" x="327.8" y="0" width="6.0" height="120"/><rect class="r0" x="333.9" y="0" width="28.2" height="120"/><polyline points="0.0,112.0 2.0,107.4 4.0,107.5 6.0,105.9 8.0,106.4 10.1,105.2 12.1,103.8 14.1,104.6 16.1,99.8 18.1,100.5 20.1,85.6 22.1,81.2 24.1,76.2 26.1,71.6 28.2,81.4 30.2,86.9 32.2,84.4 34.2,83.3 36.2,89.4 38.2,86.4 40.2,90.7 42.2,77.4 44.2,86.0 46.3,90.3 48.3,95.5 50.3,74.1 52.3,73.9 54.3,78.4 56.3,80.6 58.3,84.9 60.3,86.2 62.3,80.8 64.4,86.3 66.4,83.9 68.4,83.8 70.4,84.2 72.4,77.3 74.4,76.9 76.4,76.5 78.4,76.5 80.4,75.0 82.5,73.5 84.5,72.8 86.5,68.8 88.5,72.1 90.5,70.1 92.5,67.7 94.5,69.0 96.5,62.0 98.5,67.0 100.6,66.0 102.6,62.9 104.6,62.3 106.6,61.3 108.6,68.2 110.6,70.9 112.6,74.0 114.6,76.7 116.6,74.8 118.7,80.8 120.7,81.4 122.7,79.8 124.7,77.1 126.7,75.4 128.7,74.7 130.7,74.0 132.7,73.8 134.7,72.6 136.8,70.4 138.8,67.6 140.8,62.3 142.8,51.6 144.8,54.9 146.8,54.6 148.8,56.0 150.8,41.3 152.8,36.7 154.9,37.3 156.9,32.5 158.9,30.9 160.9,32.9 162.9,38.7 164.9,37.4 166.9,46.9 168.9,44.5 170.9,16.5 173.0,8.0 175.0,39.4 177.0,57.3 179.0,57.0 181.0,56.8 183.0,53.6 185.0,60.4 187.0,54.4 189.1,58.0 191.1,53.9 193.1,50.7 195.1,40.2 197.1,51.5 199.1,50.1 201.1,59.2 203.1,73.8 205.1,78.7 207.2,78.0 209.2,71.4 211.2,91.3 213.2,79.4 215.2,83.6 217.2,73.6 219.2,59.8 221.2,49.6 223.2,69.1 225.3,73.1 227.3,73.0 229.3,78.6 231.3,86.4 233.3,76.2 235.3,86.8 237.3,88.4 239.3,82.7 241.3,86.4 243.4,84.4 245.4,94.4 247.4,91.7 249.4,83.6 251.4,88.2 253.4,79.8 255.4,78.8 257.4,77.5 259.4,78.8 261.5,80.9 263.5,81.3 265.5,80.3 267.5,81.2 269.5,81.5 271.5,75.1 273.5,74.0 275.5,80.7 277.5,84.1 279.6,83.5 281.6,86.6 283.6,86.7 285.6,80.3 287.6,85.3 289.6,78.6 291.6,80.1 293.6,80.7 295.6,79.6 297.7,81.7 299.7,86.2 301.7,86.6 303.7,90.7 305.7,87.7 307.7,87.6 309.7,97.0 311.7,95.6 313.7,98.6 315.8,96.2 317.8,97.8 319.8,92.2 321.8,92.1 323.8,91.2 325.8,91.8 327.8,92.0 329.8,88.4 331.8,89.0 333.9,87.9 335.9,89.8 337.9,83.9 339.9,86.5 341.9,82.0 343.9,83.4 345.9,78.0 347.9,75.5 349.9,70.4 352.0,71.5 354.0,70.1 356.0,70.4 358.0,72.0 360.0,67.7"/></svg><figcaption><span class="k0">calm</span><span class="k1">turbulent</span><span class="k2">crisis</span></figcaption></figure>
+    <div class="qbody">
+      <p class="qmeta"><span class="status">In progress</span><span class="qno">project 01</span></p>
+      <h3>Market Regime Detection with Hidden Markov Models</h3>
+      <p class="qq"><b>Research question.</b> Can we detect hidden market regimes in real time, using only information available at each date, and adapt portfolio allocation to reduce risk after transaction costs?</p>
+      <p class="qtags">Gaussian &amp; Student-t HMM · filtered probabilities · walk-forward backtests · Python</p>
+      <div class="qlinks" aria-label="Project resources, coming soon">
+        <span class="qbtn" aria-disabled="true">Overview<small>soon</small></span>
+        <span class="qbtn" aria-disabled="true">GitHub<small>soon</small></span>
+        <span class="qbtn" aria-disabled="true">Demo<small>soon</small></span>
+        <span class="qbtn" aria-disabled="true">Report<small>soon</small></span>
+      </div>
+    </div>
+  </article>
+  <div class="qgrid">
+  <article class="qcard v">
+    <figure class="qviz" aria-hidden="true"><svg class="bsv" viewBox="0 0 360 120" preserveAspectRatio="none"><polyline class="pay" points="0.0,114.0 2.2,114.0 4.5,114.0 6.8,114.0 9.0,114.0 11.2,114.0 13.5,114.0 15.7,114.0 18.0,114.0 20.2,114.0 22.5,114.0 24.8,114.0 27.0,114.0 29.2,114.0 31.5,114.0 33.8,114.0 36.0,114.0 38.2,114.0 40.5,114.0 42.8,114.0 45.0,114.0 47.2,114.0 49.5,114.0 51.7,114.0 54.0,114.0 56.2,114.0 58.5,114.0 60.8,114.0 63.0,114.0 65.2,114.0 67.5,114.0 69.8,114.0 72.0,114.0 74.2,114.0 76.5,114.0 78.8,114.0 81.0,114.0 83.2,114.0 85.5,114.0 87.8,114.0 90.0,114.0 92.2,114.0 94.5,114.0 96.8,114.0 99.0,114.0 101.2,114.0 103.5,114.0 105.8,114.0 108.0,114.0 110.3,114.0 112.5,114.0 114.7,114.0 117.0,114.0 119.2,114.0 121.5,114.0 123.8,114.0 126.0,114.0 128.2,114.0 130.5,114.0 132.8,114.0 135.0,114.0 137.2,114.0 139.5,114.0 141.8,114.0 144.0,114.0 146.2,114.0 148.5,114.0 150.8,114.0 153.0,114.0 155.2,114.0 157.5,114.0 159.8,114.0 162.0,114.0 164.2,114.0 166.5,114.0 168.8,114.0 171.0,114.0 173.2,114.0 175.5,114.0 177.8,114.0 180.0,114.0 182.2,112.9 184.5,111.7 186.8,110.6 189.0,109.5 191.2,108.4 193.5,107.2 195.7,106.1 198.0,105.0 200.2,103.9 202.5,102.7 204.8,101.6 207.0,100.5 209.3,99.3 211.5,98.2 213.8,97.1 216.0,96.0 218.2,94.8 220.5,93.7 222.8,92.6 225.0,91.4 227.2,90.3 229.5,89.2 231.8,88.1 234.0,86.9 236.2,85.8 238.5,84.7 240.7,83.6 243.0,82.4 245.2,81.3 247.5,80.2 249.8,79.0 252.0,77.9 254.3,76.8 256.5,75.7 258.8,74.5 261.0,73.4 263.2,72.3 265.5,71.1 267.8,70.0 270.0,68.9 272.2,67.8 274.5,66.6 276.8,65.5 279.0,64.4 281.2,63.3 283.5,62.1 285.8,61.0 288.0,59.9 290.2,58.7 292.5,57.6 294.8,56.5 297.0,55.4 299.2,54.2 301.5,53.1 303.8,52.0 306.0,50.9 308.2,49.7 310.5,48.6 312.8,47.5 315.0,46.3 317.2,45.2 319.5,44.1 321.8,43.0 324.0,41.8 326.2,40.7 328.5,39.6 330.8,38.4 333.0,37.3 335.2,36.2 337.5,35.1 339.8,33.9 342.0,32.8 344.2,31.7 346.5,30.6 348.8,29.4 351.0,28.3 353.2,27.2 355.5,26.0 357.8,24.9 360.0,23.8"/><polyline class="t1" points="0.0,114.0 2.2,114.0 4.5,114.0 6.8,114.0 9.0,114.0 11.2,114.0 13.5,114.0 15.7,114.0 18.0,114.0 20.2,114.0 22.5,114.0 24.8,114.0 27.0,114.0 29.2,114.0 31.5,114.0 33.8,114.0 36.0,114.0 38.2,114.0 40.5,114.0 42.8,114.0 45.0,114.0 47.2,114.0 49.5,114.0 51.7,114.0 54.0,114.0 56.2,114.0 58.5,113.9 60.8,113.9 63.0,113.9 65.2,113.9 67.5,113.9 69.8,113.9 72.0,113.9 74.2,113.8 76.5,113.8 78.8,113.8 81.0,113.8 83.2,113.7 85.5,113.7 87.8,113.6 90.0,113.6 92.2,113.5 94.5,113.5 96.8,113.4 99.0,113.3 101.2,113.3 103.5,113.2 105.8,113.1 108.0,113.0 110.3,112.8 112.5,112.7 114.7,112.6 117.0,112.4 119.2,112.3 121.5,112.1 123.8,111.9 126.0,111.7 128.2,111.5 130.5,111.3 132.8,111.1 135.0,110.8 137.2,110.5 139.5,110.3 141.8,110.0 144.0,109.7 146.2,109.3 148.5,109.0 150.8,108.6 153.0,108.2 155.2,107.8 157.5,107.4 159.8,107.0 162.0,106.5 164.2,106.0 166.5,105.5 168.8,105.0 171.0,104.5 173.2,104.0 175.5,103.4 177.8,102.8 180.0,102.2 182.2,101.6 184.5,101.0 186.8,100.3 189.0,99.6 191.2,98.9 193.5,98.2 195.7,97.5 198.0,96.8 200.2,96.0 202.5,95.3 204.8,94.5 207.0,93.7 209.3,92.9 211.5,92.0 213.8,91.2 216.0,90.3 218.2,89.5 220.5,88.6 222.8,87.7 225.0,86.8 227.2,85.9 229.5,85.0 231.8,84.0 234.0,83.1 236.2,82.1 238.5,81.2 240.7,80.2 243.0,79.2 245.2,78.2 247.5,77.2 249.8,76.2 252.0,75.2 254.3,74.2 256.5,73.1 258.8,72.1 261.0,71.1 263.2,70.0 265.5,69.0 267.8,67.9 270.0,66.9 272.2,65.8 274.5,64.7 276.8,63.7 279.0,62.6 281.2,61.5 283.5,60.4 285.8,59.3 288.0,58.3 290.2,57.2 292.5,56.1 294.8,55.0 297.0,53.9 299.2,52.8 301.5,51.7 303.8,50.6 306.0,49.5 308.2,48.4 310.5,47.3 312.8,46.1 315.0,45.0 317.2,43.9 319.5,42.8 321.8,41.7 324.0,40.6 326.2,39.5 328.5,38.3 330.8,37.2 333.0,36.1 335.2,35.0 337.5,33.9 339.8,32.7 342.0,31.6 344.2,30.5 346.5,29.4 348.8,28.3 351.0,27.1 353.2,26.0 355.5,24.9 357.8,23.8 360.0,22.6"/><polyline class="t2" points="0.0,113.6 2.2,113.6 4.5,113.5 6.8,113.5 9.0,113.4 11.2,113.4 13.5,113.3 15.7,113.3 18.0,113.2 20.2,113.1 22.5,113.1 24.8,113.0 27.0,112.9 29.2,112.8 31.5,112.7 33.8,112.6 36.0,112.5 38.2,112.4 40.5,112.3 42.8,112.2 45.0,112.1 47.2,112.0 49.5,111.8 51.7,111.7 54.0,111.5 56.2,111.4 58.5,111.2 60.8,111.1 63.0,110.9 65.2,110.7 67.5,110.5 69.8,110.3 72.0,110.1 74.2,109.9 76.5,109.7 78.8,109.4 81.0,109.2 83.2,108.9 85.5,108.7 87.8,108.4 90.0,108.2 92.2,107.9 94.5,107.6 96.8,107.3 99.0,107.0 101.2,106.7 103.5,106.3 105.8,106.0 108.0,105.6 110.3,105.3 112.5,104.9 114.7,104.6 117.0,104.2 119.2,103.8 121.5,103.4 123.8,103.0 126.0,102.5 128.2,102.1 130.5,101.7 132.8,101.2 135.0,100.7 137.2,100.3 139.5,99.8 141.8,99.3 144.0,98.8 146.2,98.3 148.5,97.8 150.8,97.2 153.0,96.7 155.2,96.1 157.5,95.6 159.8,95.0 162.0,94.4 164.2,93.9 166.5,93.3 168.8,92.6 171.0,92.0 173.2,91.4 175.5,90.8 177.8,90.1 180.0,89.5 182.2,88.8 184.5,88.2 186.8,87.5 189.0,86.8 191.2,86.1 193.5,85.4 195.7,84.7 198.0,84.0 200.2,83.2 202.5,82.5 204.8,81.8 207.0,81.0 209.3,80.3 211.5,79.5 213.8,78.7 216.0,77.9 218.2,77.1 220.5,76.3 222.8,75.5 225.0,74.7 227.2,73.9 229.5,73.1 231.8,72.3 234.0,71.4 236.2,70.6 238.5,69.7 240.7,68.9 243.0,68.0 245.2,67.1 247.5,66.3 249.8,65.4 252.0,64.5 254.3,63.6 256.5,62.7 258.8,61.8 261.0,60.9 263.2,60.0 265.5,59.1 267.8,58.2 270.0,57.2 272.2,56.3 274.5,55.4 276.8,54.4 279.0,53.5 281.2,52.5 283.5,51.6 285.8,50.6 288.0,49.6 290.2,48.7 292.5,47.7 294.8,46.7 297.0,45.7 299.2,44.8 301.5,43.8 303.8,42.8 306.0,41.8 308.2,40.8 310.5,39.8 312.8,38.8 315.0,37.8 317.2,36.8 319.5,35.8 321.8,34.7 324.0,33.7 326.2,32.7 328.5,31.7 330.8,30.6 333.0,29.6 335.2,28.6 337.5,27.5 339.8,26.5 342.0,25.5 344.2,24.4 346.5,23.4 348.8,22.3 351.0,21.3 353.2,20.2 355.5,19.2 357.8,18.1 360.0,17.0"/><polyline class="t3" points="0.0,111.5 2.2,111.3 4.5,111.2 6.8,111.0 9.0,110.8 11.2,110.7 13.5,110.5 15.7,110.3 18.0,110.2 20.2,110.0 22.5,109.8 24.8,109.6 27.0,109.4 29.2,109.1 31.5,108.9 33.8,108.7 36.0,108.5 38.2,108.2 40.5,108.0 42.8,107.7 45.0,107.4 47.2,107.2 49.5,106.9 51.7,106.6 54.0,106.3 56.2,106.0 58.5,105.7 60.8,105.4 63.0,105.1 65.2,104.8 67.5,104.4 69.8,104.1 72.0,103.7 74.2,103.4 76.5,103.0 78.8,102.6 81.0,102.3 83.2,101.9 85.5,101.5 87.8,101.1 90.0,100.7 92.2,100.2 94.5,99.8 96.8,99.4 99.0,99.0 101.2,98.5 103.5,98.1 105.8,97.6 108.0,97.1 110.3,96.6 112.5,96.2 114.7,95.7 117.0,95.2 119.2,94.7 121.5,94.1 123.8,93.6 126.0,93.1 128.2,92.6 130.5,92.0 132.8,91.5 135.0,90.9 137.2,90.4 139.5,89.8 141.8,89.2 144.0,88.6 146.2,88.0 148.5,87.4 150.8,86.8 153.0,86.2 155.2,85.6 157.5,85.0 159.8,84.3 162.0,83.7 164.2,83.1 166.5,82.4 168.8,81.7 171.0,81.1 173.2,80.4 175.5,79.7 177.8,79.0 180.0,78.4 182.2,77.7 184.5,77.0 186.8,76.3 189.0,75.5 191.2,74.8 193.5,74.1 195.7,73.4 198.0,72.6 200.2,71.9 202.5,71.1 204.8,70.4 207.0,69.6 209.3,68.9 211.5,68.1 213.8,67.3 216.0,66.5 218.2,65.8 220.5,65.0 222.8,64.2 225.0,63.4 227.2,62.6 229.5,61.7 231.8,60.9 234.0,60.1 236.2,59.3 238.5,58.5 240.7,57.6 243.0,56.8 245.2,55.9 247.5,55.1 249.8,54.2 252.0,53.4 254.3,52.5 256.5,51.7 258.8,50.8 261.0,49.9 263.2,49.0 265.5,48.2 267.8,47.3 270.0,46.4 272.2,45.5 274.5,44.6 276.8,43.7 279.0,42.8 281.2,41.9 283.5,41.0 285.8,40.1 288.0,39.1 290.2,38.2 292.5,37.3 294.8,36.4 297.0,35.4 299.2,34.5 301.5,33.6 303.8,32.6 306.0,31.7 308.2,30.7 310.5,29.8 312.8,28.8 315.0,27.9 317.2,26.9 319.5,26.0 321.8,25.0 324.0,24.0 326.2,23.1 328.5,22.1 330.8,21.1 333.0,20.1 335.2,19.2 337.5,18.2 339.8,17.2 342.0,16.2 344.2,15.2 346.5,14.2 348.8,13.2 351.0,12.2 353.2,11.2 355.5,10.2 357.8,9.2 360.0,8.2"/></svg><figcaption><span class="kp">payoff</span><span class="k0">call value, T = 3m · 1y · 2y</span></figcaption></figure>
+    <div class="qbody">
+      <p class="qmeta"><span class="status planned">Planned</span><span class="qno">project 02</span></p>
+      <h3>Derivatives Pricing and Risk Engine</h3>
+      <p class="qq"><b>Research question.</b> How do analytical, PDE and Monte Carlo methods compare for pricing European, American and barrier options, in accuracy, stability and speed?</p>
+      <p class="qtags">Black–Scholes · finite differences &amp; Crank–Nicolson · Monte Carlo · Heston · Greeks</p>
+      <div class="qlinks" aria-label="Project resources, coming soon">
+        <span class="qbtn" aria-disabled="true">Overview<small>soon</small></span>
+        <span class="qbtn" aria-disabled="true">GitHub<small>soon</small></span>
+        <span class="qbtn" aria-disabled="true">Demo<small>soon</small></span>
+        <span class="qbtn" aria-disabled="true">Report<small>soon</small></span>
+      </div>
+    </div>
+  </article>
+  <article class="qcard v">
+    <figure class="qviz" aria-hidden="true"><svg class="prv" viewBox="0 0 360 120" preserveAspectRatio="none"><line class="b" x1="0" x2="360" y1="14.0" y2="14.0"/><line class="b" x1="0" x2="360" y1="106.0" y2="106.0"/><line class="sw" x1="169.4" x2="169.4" y1="0" y2="120"/><line class="sw" x1="254.1" x2="254.1" y1="0" y2="120"/><polyline points="0.0,106.0 2.6,106.0 5.3,106.0 7.9,106.0 10.6,106.0 13.2,106.0 15.9,106.0 18.5,106.0 21.2,106.0 23.8,106.0 26.5,106.0 29.1,106.0 31.8,106.0 34.4,106.0 37.1,106.0 39.7,106.0 42.4,106.0 45.0,106.0 47.6,106.0 50.3,106.0 52.9,106.0 55.6,106.0 58.2,106.0 60.9,106.0 63.5,106.0 66.2,106.0 68.8,106.0 71.5,106.0 74.1,106.0 76.8,106.0 79.4,106.0 82.1,106.0 84.7,106.0 87.4,106.0 90.0,106.0 92.6,106.0 95.3,106.0 97.9,106.0 100.6,106.0 103.2,106.0 105.9,106.0 108.5,106.0 111.2,106.0 113.8,106.0 116.5,106.0 119.1,106.0 121.8,106.0 124.4,106.0 127.1,106.0 129.7,106.0 132.4,106.0 135.0,106.0 137.6,106.0 140.3,106.0 142.9,106.0 145.6,106.0 148.2,106.0 150.9,106.0 153.5,106.0 156.2,106.0 158.8,106.0 161.5,106.0 164.1,106.0 166.8,106.0 169.4,106.0 172.1,100.9 174.7,95.9 177.4,91.1 180.0,86.3 182.6,81.8 185.3,77.3 187.9,73.0 190.6,68.8 193.2,64.8 195.9,60.9 198.5,57.1 201.2,53.5 203.8,50.0 206.5,46.7 209.1,43.5 211.8,40.4 214.4,37.5 217.1,34.8 219.7,32.2 222.4,29.7 225.0,27.5 227.6,25.3 230.3,23.4 232.9,21.6 235.6,20.0 238.2,18.5 240.9,17.3 243.5,16.2 246.2,15.3 248.8,14.6 251.5,14.2 254.1,14.0 256.8,14.0 259.4,14.0 262.1,14.0 264.7,14.0 267.4,14.0 270.0,14.0 272.6,14.0 275.3,14.0 277.9,14.0 280.6,14.0 283.2,14.0 285.9,14.0 288.5,14.0 291.2,14.0 293.8,14.0 296.5,14.0 299.1,14.0 301.8,14.0 304.4,14.0 307.1,14.0 309.7,14.0 312.4,14.0 315.0,14.0 317.6,14.0 320.3,14.0 322.9,14.0 325.6,14.0 328.2,14.0 330.9,14.0 333.5,14.0 336.2,14.0 338.8,14.0 341.5,14.0 344.1,14.0 346.8,14.0 349.4,14.0 352.1,14.0 354.7,14.0 357.4,14.0 360.0,14.0"/></svg><figcaption><span class="k0">optimal price u*(t)</span><span class="k1">bounds P<sub>min</sub>, P<sub>max</sub></span></figcaption></figure>
+    <div class="qbody">
+      <p class="qmeta"><span class="status done">Code released</span><span class="qno">project 03</span></p>
+      <h3>Optimal Dynamic Pricing under Bass Diffusion</h3>
+      <p class="qq"><b>Research question.</b> How should a firm price a new product inside a regulated price band to maximise life-cycle profit while reaching a market-penetration target? The optimal price is unimodal, switching at the Bass inflection point.</p>
+      <p class="qtags">Pontryagin / optimal control · Bass diffusion · iPhone sales calibration · Python</p>
+      <div class="qlinks">
+        <a class="qbtn live" href="https://github.com/achrafbouhmady/optimal-pricing-regulated-markets" target="_blank" rel="noopener">GitHub<small>code &amp; data</small></a>
+        <span class="qbtn" aria-disabled="true">Paper<small>under review</small></span>
+      </div>
+    </div>
+  </article>
+  </div>
+  <p class="qnext"><span>also —</span> mean field games in finance: many interacting agents in a market, modelled with game theory and optimisation.</p>
+  <p class="qnext"><span>next on the bench —</span> optimal execution under regime switching (HJB), and portfolios kept inside a viability kernel for drawdown control.</p>
+</section>
+
+<section class="block has-bg" id="papers">
+  <canvas class="bg" data-bg="sir" aria-hidden="true"></canvas>
+  <div class="head"><h2 class="split" data-split>Publications</h2><span class="script">a few I’m proud of</span></div>
+  <ul class="papers">
+    <li><span class="y">2026</span><a href="https://www.sciencedirect.com/science/article/abs/pii/S0947358026000543">Hamilton–Jacobi reachability for viability analysis of constrained waste-to-energy systems under adversarial uncertainty</a><em>European Journal of Control</em></li>
+    <li><span class="y">2026</span><a href="http://www.iapress.org/index.php/soic/article/view/2529">Dynamic portfolio optimisation in Morocco’s stock market through machine-learning selection and complex mean-variance allocation</a><em>Statistics, Optimization &amp; Information Computing</em></li>
+    <li><span class="y">2026</span><a href="https://doi.org/10.5269/bspm.79640">Optimal strategies for a controlled SIR model with dynamic reproduction number and economic feedback</a><em>Boletim da Sociedade Paranaense de Matemática, vol. 44, no. 3, pp. 1–17</em></li>
+    <li><span class="y">2025</span><a href="https://www.tandfonline.com/doi/full/10.1080/02331934.2025.2606328">Dynamic decision modeling for viable short and long term production policies: an HJB approach</a><em>Optimization</em></li>
+    <li><span class="y">2025</span><a href="https://link.springer.com/chapter/10.1007/978-3-032-14430-0_24">Artificial intelligence techniques in financial trading: a systematic literature review</a><em>ICAICS 2025, Springer</em></li>
+  </ul>
+  <p class="more">Everything else is on <a class="link-u" href="https://scholar.google.com/citations?user=Ea60nt8AAAAJ&amp;hl=en">Google Scholar</a> and <a class="link-u" href="https://www.researchgate.net/profile/Achraf-Bouhmady">ResearchGate</a>.</p>
+</section>
+
 <section class="block alt has-bg" id="story">
   <canvas class="bg" data-bg="levels" aria-hidden="true"></canvas>
-  <div class="head"><h2 class="split" data-split>Resume</h2><span class="script">my story</span></div>
+  <div class="head"><h2 class="split" data-split>Resume</h2><span class="script">my story</span><a class="link-u cvdl" href="cv/CV_Achraf_Bouhmady.pdf" target="_blank" rel="noopener">Download the full CV (PDF)</a></div>
   <div class="story">
     <div>
       <h3 class="col-title">Experience</h3>
@@ -118,54 +187,6 @@
   </div>
 </section>
 
-<section class="block has-bg" id="papers">
-  <canvas class="bg" data-bg="sir" aria-hidden="true"></canvas>
-  <div class="head"><h2 class="split" data-split>Publications</h2><span class="script">a few I’m proud of</span></div>
-  <ul class="papers">
-    <li><span class="y">2026</span><a href="https://www.sciencedirect.com/science/article/abs/pii/S0947358026000543">Hamilton–Jacobi reachability for viability analysis of constrained waste-to-energy systems under adversarial uncertainty</a><em>European Journal of Control</em></li>
-    <li><span class="y">2026</span><a href="http://www.iapress.org/index.php/soic/article/view/2529">Dynamic portfolio optimisation in Morocco’s stock market through machine-learning selection and complex mean-variance allocation</a><em>Statistics, Optimization &amp; Information Computing</em></li>
-    <li><span class="y">2026</span><a href="https://doi.org/10.5269/bspm.79640">Optimal strategies for a controlled SIR model with dynamic reproduction number and economic feedback</a><em>Boletim da Sociedade Paranaense de Matemática, vol. 44, no. 3, pp. 1–17</em></li>
-    <li><span class="y">2025</span><a href="https://www.tandfonline.com/doi/full/10.1080/02331934.2025.2606328">Dynamic decision modeling for viable short and long term production policies: an HJB approach</a><em>Optimization</em></li>
-    <li><span class="y">2025</span><a href="https://link.springer.com/chapter/10.1007/978-3-032-14430-0_24">Artificial intelligence techniques in financial trading: a systematic literature review</a><em>ICAICS 2025, Springer</em></li>
-  </ul>
-  <p class="more">Everything else is on <a class="link-u" href="https://scholar.google.com/citations?user=Ea60nt8AAAAJ&amp;hl=en">Google Scholar</a> and <a class="link-u" href="https://www.researchgate.net/profile/Achraf-Bouhmady">ResearchGate</a>.</p>
-</section>
-
-<section class="block alt has-bg" id="quant">
-  <canvas class="bg" data-bg="regimes" aria-hidden="true"></canvas>
-  <div class="head"><h2 class="split" data-split>Quantitative finance</h2><span class="script">research in progress</span></div>
-  <p class="big">I build stochastic models, optimisation algorithms and numerical methods for <span class="hl">financial decisions under uncertainty</span>: hidden states, optimal control and risk constraints that must hold.</p>
-  <article class="qcard">
-    <figure class="qviz" aria-hidden="true"><svg viewBox="0 0 360 120" preserveAspectRatio="none"><rect class="r0" x="0.0" y="0" width="20.1" height="120"/><rect class="r1" x="20.1" y="0" width="36.2" height="120"/><rect class="r0" x="56.3" y="0" width="86.5" height="120"/><rect class="r1" x="142.8" y="0" width="10.1" height="120"/><rect class="r0" x="152.8" y="0" width="6.0" height="120"/><rect class="r1" x="158.9" y="0" width="12.1" height="120"/><rect class="r2" x="170.9" y="0" width="8.0" height="120"/><rect class="r0" x="179.0" y="0" width="8.0" height="120"/><rect class="r1" x="187.0" y="0" width="40.2" height="120"/><rect class="r0" x="227.3" y="0" width="2.0" height="120"/><rect class="r1" x="229.3" y="0" width="28.2" height="120"/><rect class="r0" x="257.4" y="0" width="70.4" height="120"/><rect class="r1" x="327.8" y="0" width="6.0" height="120"/><rect class="r0" x="333.9" y="0" width="28.2" height="120"/><polyline points="0.0,112.0 2.0,107.4 4.0,107.5 6.0,105.9 8.0,106.4 10.1,105.2 12.1,103.8 14.1,104.6 16.1,99.8 18.1,100.5 20.1,85.6 22.1,81.2 24.1,76.2 26.1,71.6 28.2,81.4 30.2,86.9 32.2,84.4 34.2,83.3 36.2,89.4 38.2,86.4 40.2,90.7 42.2,77.4 44.2,86.0 46.3,90.3 48.3,95.5 50.3,74.1 52.3,73.9 54.3,78.4 56.3,80.6 58.3,84.9 60.3,86.2 62.3,80.8 64.4,86.3 66.4,83.9 68.4,83.8 70.4,84.2 72.4,77.3 74.4,76.9 76.4,76.5 78.4,76.5 80.4,75.0 82.5,73.5 84.5,72.8 86.5,68.8 88.5,72.1 90.5,70.1 92.5,67.7 94.5,69.0 96.5,62.0 98.5,67.0 100.6,66.0 102.6,62.9 104.6,62.3 106.6,61.3 108.6,68.2 110.6,70.9 112.6,74.0 114.6,76.7 116.6,74.8 118.7,80.8 120.7,81.4 122.7,79.8 124.7,77.1 126.7,75.4 128.7,74.7 130.7,74.0 132.7,73.8 134.7,72.6 136.8,70.4 138.8,67.6 140.8,62.3 142.8,51.6 144.8,54.9 146.8,54.6 148.8,56.0 150.8,41.3 152.8,36.7 154.9,37.3 156.9,32.5 158.9,30.9 160.9,32.9 162.9,38.7 164.9,37.4 166.9,46.9 168.9,44.5 170.9,16.5 173.0,8.0 175.0,39.4 177.0,57.3 179.0,57.0 181.0,56.8 183.0,53.6 185.0,60.4 187.0,54.4 189.1,58.0 191.1,53.9 193.1,50.7 195.1,40.2 197.1,51.5 199.1,50.1 201.1,59.2 203.1,73.8 205.1,78.7 207.2,78.0 209.2,71.4 211.2,91.3 213.2,79.4 215.2,83.6 217.2,73.6 219.2,59.8 221.2,49.6 223.2,69.1 225.3,73.1 227.3,73.0 229.3,78.6 231.3,86.4 233.3,76.2 235.3,86.8 237.3,88.4 239.3,82.7 241.3,86.4 243.4,84.4 245.4,94.4 247.4,91.7 249.4,83.6 251.4,88.2 253.4,79.8 255.4,78.8 257.4,77.5 259.4,78.8 261.5,80.9 263.5,81.3 265.5,80.3 267.5,81.2 269.5,81.5 271.5,75.1 273.5,74.0 275.5,80.7 277.5,84.1 279.6,83.5 281.6,86.6 283.6,86.7 285.6,80.3 287.6,85.3 289.6,78.6 291.6,80.1 293.6,80.7 295.6,79.6 297.7,81.7 299.7,86.2 301.7,86.6 303.7,90.7 305.7,87.7 307.7,87.6 309.7,97.0 311.7,95.6 313.7,98.6 315.8,96.2 317.8,97.8 319.8,92.2 321.8,92.1 323.8,91.2 325.8,91.8 327.8,92.0 329.8,88.4 331.8,89.0 333.9,87.9 335.9,89.8 337.9,83.9 339.9,86.5 341.9,82.0 343.9,83.4 345.9,78.0 347.9,75.5 349.9,70.4 352.0,71.5 354.0,70.1 356.0,70.4 358.0,72.0 360.0,67.7"/></svg><figcaption><span class="k0">calm</span><span class="k1">turbulent</span><span class="k2">crisis</span></figcaption></figure>
-    <div class="qbody">
-      <p class="qmeta"><span class="status">In progress</span><span class="qno">project 01</span></p>
-      <h3>Market Regime Detection with Hidden Markov Models</h3>
-      <p class="qq"><b>Research question.</b> Can we detect hidden market regimes in real time, using only information available at each date, and adapt portfolio allocation to reduce risk after transaction costs?</p>
-      <p class="qtags">Gaussian &amp; Student-t HMM · filtered probabilities · walk-forward backtests · Python</p>
-      <div class="qlinks" aria-label="Project resources, coming soon">
-        <span class="qbtn" aria-disabled="true">Overview<small>soon</small></span>
-        <span class="qbtn" aria-disabled="true">GitHub<small>soon</small></span>
-        <span class="qbtn" aria-disabled="true">Demo<small>soon</small></span>
-        <span class="qbtn" aria-disabled="true">Report<small>soon</small></span>
-      </div>
-    </div>
-  </article>
-  <p class="qnext"><span>next on the bench —</span> optimal execution under regime switching (HJB), and portfolios kept inside a viability kernel for drawdown control.</p>
-</section>
-
-<section class="block has-bg" id="work">
-  <canvas class="bg" data-bg="mfg" aria-hidden="true"></canvas>
-  <div class="head"><h2 class="split" data-split>Work</h2><span class="script">projects &amp; cases</span></div>
-  <ul class="work">
-    <li><h4>Mean field games in finance</h4><p>Many interacting agents in a market, modelled with game theory and optimisation.</p><span class="kind">research</span></li>
-    <li><h4>Optimal pricing strategy</h4><p>Pricing and advertising as a control problem; equilibrium and competition.</p><span class="kind">control</span></li>
-    <li><h4>Nonlinear estimation</h4><p>Fitting nonlinear models where linear tools give up. MATLAB.</p><span class="kind">numerics</span></li>
-    <li><h4>FoodHub orders</h4><p>What drives restaurant demand on a food-delivery platform.</p><span class="kind">data</span></li>
-    <li><h4>Predicting potential customers</h4><p>EdTech leads: who is likely to convert, and why.</p><span class="kind">ML</span></li>
-    <li><h4>A portfolio AI can cite</h4><p>Short essay on making data work verifiable and reproducible.</p><span class="kind">writing</span></li>
-  </ul>
-</section>
-
 <section class="contact has-bg" id="contact">
   <canvas class="bg" data-bg="focus" aria-hidden="true"></canvas>
   <span class="script">say hi</span>
@@ -182,6 +203,6 @@
 </main>
 <footer class="foot"><span>© 2026 Achraf Bouhmady</span><span>made in Rabat</span></footer>
 
-<script src="main.js?v=16"></script>
+<script src="main.js?v=17"></script>
 </body>
 </html>
