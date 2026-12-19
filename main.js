@@ -42,7 +42,7 @@ $$('.roll').forEach(el => split(el));
 })();
 
 // reveal on scroll
-$$('.block .head ~ *, .papers li, .work li, .tl li, .contact p, .contact .mail').forEach(e => e.classList.add('rv'));
+$$('.block .head ~ *, .papers li, .tl li, .contact p, .contact .mail').forEach(e => e.classList.add('rv'));
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .15 });
 $$('.rv, .split:not(.name)').forEach(e => io.observe(e));
 
@@ -222,33 +222,6 @@ $('#theme').onclick = () => {
           ctx.globalAlpha = .45; ctx.font = '600 18px Caveat, cursive'; ctx.fillStyle = css('--navy'); ctx.fillText('S', left + 8, top + 14); ctx.fillStyle = css('--green'); ctx.fillText('I', left + 28, top + 14); ctx.fillStyle = TEAL; ctx.fillText('R', left + 44, top + 14);
           ctx.fillStyle = css('--green'); ctx.fillText('u(t)', left - 30, top + h + 17); }
         ctx.globalAlpha = 1; k++;
-      };
-    },
-
-    // Work: a mean field game, many small agents chase a moving target while avoiding crowds
-    mfg(ctx, W, H) {
-      const n = W < 700 ? 60 : 130, A = Array.from({ length: n }, (_, i) => ({ x: Math.random() * W, y: Math.random() * H, vx: 0, vy: 0, g: i % 2 }));
-      const cell = 60, grid = new Map();
-      return t => {
-        ctx.clearRect(0, 0, W, H);
-        const T = [[W * (.5 + .4 * Math.cos(t * .35)), H * (.5 + .35 * Math.sin(t * .47))], [W * (.5 + .4 * Math.cos(t * .29 + 2.4)), H * (.5 + .35 * Math.sin(t * .41 + 1.3))]];
-        grid.clear();
-        for (const a of A) { const key = (a.x / cell | 0) + ',' + (a.y / cell | 0); (grid.get(key) || grid.set(key, []).get(key)).push(a); }
-        for (const a of A) {
-          const [tx, ty] = T[a.g], dd = Math.hypot(tx - a.x, ty - a.y) + 1;
-          let fx = (tx - a.x) / dd * .09 + (Math.random() - .5) * .06, fy = (ty - a.y) / dd * .09 + (Math.random() - .5) * .06;
-          const gx = a.x / cell | 0, gy = a.y / cell | 0;
-          for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) for (const b of grid.get((gx + i) + ',' + (gy + j)) || []) {
-            if (b === a) continue; const dx = a.x - b.x, dy = a.y - b.y, d2 = dx * dx + dy * dy + 1;
-            if (d2 < 1600) { fx += dx / d2 * .9; fy += dy / d2 * .9; }
-          }
-          a.vx = (a.vx + fx) * .9; a.vy = (a.vy + fy) * .9; a.x += a.vx; a.y += a.vy;
-          ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(a.x - a.vx * 4, a.y - a.vy * 4);
-          ctx.strokeStyle = css('--navy'); ctx.globalAlpha = .2; ctx.lineWidth = 1.1; ctx.stroke();
-          ctx.beginPath(); ctx.arc(a.x, a.y, 1.8, 0, 6.283); ctx.fillStyle = a.g ? TEAL : css('--green'); ctx.globalAlpha = .45; ctx.fill();
-        }
-        T.forEach(([tx, ty], k) => { ctx.globalAlpha = .4; ctx.strokeStyle = k ? TEAL : css('--green'); ctx.lineWidth = 1.2; ctx.setLineDash([3, 4]); ctx.beginPath(); ctx.arc(tx, ty, 16, 0, 6.283); ctx.stroke(); });
-        ctx.setLineDash([]); ctx.globalAlpha = 1;
       };
     },
 
