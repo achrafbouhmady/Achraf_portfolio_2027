@@ -10,6 +10,7 @@
 <meta name="google-site-verification" content="yQ1fhEfbgcQ3BkH2O-Hhj-Iui-vrtAfQOZ_hhSu-rNM">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#f0ebe3">
+<meta name="color-scheme" content="light dark">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Achraf Bouhmady, PhD — Quantitative Research &amp; Applied Mathematics">
@@ -21,9 +22,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Achraf Bouhmady", "url": "https://achrafbouhmady.github.io/", "image": "https://achrafbouhmady.github.io/assets/portrait.jpg", "jobTitle": "Postdoctoral Researcher in Applied Mathematics", "worksFor": {"@type": "Organization", "name": "Africa Business School, Université Mohammed VI Polytechnique (UM6P)"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "Mohammed V University, Rabat"}, "email": "mailto:achraf.bouhmady@um6p.ma", "knowsAbout": ["Optimal control", "Hamilton–Jacobi–Bellman equations", "Viability theory", "Reachability analysis", "Predictive maintenance", "Quantitative finance", "Data science"], "sameAs": ["https://scholar.google.com/citations?user=Ea60nt8AAAAJ", "https://www.researchgate.net/profile/Achraf-Bouhmady", "https://www.linkedin.com/in/achrafbouhmady/", "https://twitter.com/bouhmady_achraf"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Jost:ital,wght@0,300;0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20">
+<link rel="stylesheet" href="style.css?v=21">
 <script>try{if(sessionStorage.introSeen||matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('no-intro');sessionStorage.introSeen=1}catch(e){}</script>
-<script>try{if(localStorage.theme==='dark'||(!localStorage.theme&&matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.classList.add('dark')}catch(e){}</script>
+<script>{let t=null;try{t=localStorage.theme}catch(e){}const d=t==='dark'||(t!=='light'&&matchMedia('(prefers-color-scheme:dark)').matches);document.documentElement.classList.toggle('dark',d);document.querySelector('meta[name="color-scheme"]').content=t==='dark'||t==='light'?t:'light dark';document.querySelector('meta[name="theme-color"]').content=d?'#13202a':'#f0ebe3'}</script>
 </head>
 <body>
 <div class="intro" id="intro" aria-hidden="true"><svg viewBox="0 0 1000 220"><text x="500" y="150" text-anchor="middle"><tspan style="--i:0">A</tspan><tspan style="--i:1">c</tspan><tspan style="--i:2">h</tspan><tspan style="--i:3">r</tspan><tspan style="--i:4">a</tspan><tspan style="--i:5">f</tspan><tspan style="--i:6">&#160;</tspan><tspan style="--i:7">B</tspan><tspan style="--i:8">o</tspan><tspan style="--i:9">u</tspan><tspan style="--i:10">h</tspan><tspan style="--i:11">m</tspan><tspan style="--i:12">a</tspan><tspan style="--i:13">d</tspan><tspan style="--i:14">y</tspan></text></svg></div>
@@ -38,8 +39,8 @@
     <a href="#contact" class="roll">Contact</a>
   </nav>
   <div class="top-right">
-    <button class="theme" id="theme" aria-label="Toggle dark mode"><span></span></button>
-    <button class="burger" id="burger" aria-label="Menu">menu</button>
+    <button class="theme" id="theme" type="button" aria-label="Dark mode" aria-pressed="false"><span></span></button>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu">menu</button>
   </div>
 </header>
 
@@ -61,7 +62,7 @@
     <ul class="profiles" aria-label="Profiles"><li><a href="https://scholar.google.com/citations?user=Ea60nt8AAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zm-6 9.2v3.6L12 19l6-3.2v-3.6L12 15.5l-6-3.3z"/></svg></a></li><li><a href="https://orcid.org/0000-0001-7307-2687" target="_blank" rel="noopener" aria-label="ORCID" title="ORCID"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zM8.2 17.3H6.6V7.9h1.6v9.4zM7.4 6.9a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm3 10.4V7.9h3.4c3.2 0 4.6 2.3 4.6 4.7 0 2.6-2 4.7-4.6 4.7h-3.4zm1.6-1.5h1.6c2.3 0 3.3-1.4 3.3-3.2 0-1.5-.9-3.2-3.2-3.2H12v6.4z"/></svg></a></li><li><a href="https://github.com/achrafbouhmady" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5a10.5 10.5 0 0 0-3.3 20.5c.5.1.7-.2.7-.5v-1.9c-2.9.6-3.5-1.2-3.5-1.2-.5-1.2-1.2-1.6-1.2-1.6-1-.7.1-.6.1-.6 1 .1 1.6 1.1 1.6 1.1.9 1.6 2.5 1.2 3.1.9.1-.7.4-1.2.7-1.4-2.3-.3-4.8-1.2-4.8-5.2 0-1.1.4-2.1 1.1-2.8-.1-.3-.5-1.4.1-2.8 0 0 .9-.3 2.9 1.1a10 10 0 0 1 5.2 0c2-1.4 2.9-1.1 2.9-1.1.6 1.4.2 2.5.1 2.8.7.8 1.1 1.7 1.1 2.8 0 4-2.5 4.9-4.8 5.2.4.3.7 1 .7 2v2.9c0 .3.2.6.7.5A10.5 10.5 0 0 0 12 1.5z"/></svg></a></li><li><a href="https://www.linkedin.com/in/achrafbouhmady/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 2H3.6C2.7 2 2 2.7 2 3.6v16.8c0 .9.7 1.6 1.6 1.6h16.8c.9 0 1.6-.7 1.6-1.6V3.6c0-.9-.7-1.6-1.6-1.6zM8 19H5V9.5h3V19zM6.5 8.2a1.7 1.7 0 1 1 0-3.5 1.7 1.7 0 0 1 0 3.5zM19 19h-3v-4.6c0-1.1 0-2.5-1.5-2.5s-1.8 1.2-1.8 2.4V19h-3V9.5h2.9v1.3c.4-.8 1.4-1.5 2.9-1.5 3.1 0 3.6 2 3.6 4.7V19z"/></svg></a></li></ul>
   </div>
   <figure class="me">
-    <div class="photo"><img src="assets/portrait.jpg" alt="Achraf Bouhmady" onerror="this.parentNode.classList.add('empty');this.remove()"></div>
+    <div class="photo"><img src="assets/portrait.jpg" alt="Achraf Bouhmady" width="640" height="800" fetchpriority="high" onerror="this.parentNode.classList.add('empty');this.remove()"></div>
     <figcaption><svg class="sig" viewBox="55 80 280 280" role="img" aria-label="Signature of Achraf Bouhmady"><path pathLength="1" style="--d:0.00s;--t:1.40s" d="M66.0 194.0 C66.2 193.0 65.5 191.7 67.0 188.0 C68.5 184.3 72.0 176.8 75.0 172.0 C78.0 167.2 80.8 163.0 85.0 159.0 C89.2 155.0 96.0 150.3 100.0 148.0 C104.0 145.7 106.3 145.3 109.0 145.0 C111.7 144.7 113.5 145.0 116.0 146.0 C118.5 147.0 120.7 147.3 124.0 151.0 C127.3 154.7 132.8 162.0 136.0 168.0 C139.2 174.0 140.7 178.7 143.0 187.0 C145.3 195.3 148.3 208.8 150.0 218.0 C151.7 227.2 152.5 232.7 153.0 242.0 C153.5 251.3 154.2 262.5 153.0 274.0 C151.8 285.5 149.0 300.8 146.0 311.0 C143.0 321.2 139.7 326.8 135.0 335.0 C130.3 343.2 122.8 353.7 118.0 360.0 C113.2 366.3 108.7 370.3 106.0 373.0 C103.3 375.7 103.7 375.3 102.0 376.0 C100.3 376.7 97.7 377.5 96.0 377.0 C94.3 376.5 93.3 376.7 92.0 373.0 C90.7 369.3 88.3 367.0 88.0 355.0 C87.7 343.0 88.5 314.3 90.0 301.0 C91.5 287.7 94.8 281.2 97.0 275.0 C99.2 268.8 100.2 267.8 103.0 264.0 C105.8 260.2 110.8 254.0 114.0 252.0 C117.2 250.0 118.7 249.8 122.0 252.0 C125.3 254.2 130.3 260.2 134.0 265.0 C137.7 269.8 141.7 277.8 144.0 281.0 C146.3 284.2 146.7 281.7 148.0 284.0 C149.3 286.3 149.0 291.8 152.0 295.0 C155.0 298.2 162.0 301.7 166.0 303.0 C170.0 304.3 171.8 305.7 176.0 303.0 C180.2 300.3 188.0 289.8 191.0 287.0 C194.0 284.2 193.0 290.5 194.0 286.0 C195.0 281.5 195.5 265.5 197.0 260.0 C198.5 254.5 199.8 261.7 203.0 253.0 C206.2 244.3 210.8 228.2 216.0 208.0 C221.2 187.8 230.8 148.3 234.0 132.0 C237.2 115.7 235.5 115.2 235.0 110.0 C234.5 104.8 232.8 103.2 231.0 101.0 C229.2 98.8 226.7 96.0 224.0 97.0 C221.3 98.0 217.8 102.0 215.0 107.0 C212.2 112.0 209.5 119.2 207.0 127.0 C204.5 134.8 202.2 142.8 200.0 154.0 C197.8 165.2 195.2 178.5 194.0 194.0 C192.8 209.5 193.0 236.5 193.0 247.0 C193.0 257.5 193.5 254.8 194.0 257.0 C194.5 259.2 196.0 255.5 196.0 260.0 C196.0 264.5 194.0 279.5 194.0 284.0 C194.0 288.5 195.0 281.2 196.0 287.0 C197.0 292.8 197.8 309.7 200.0 319.0 C202.2 328.3 206.8 338.3 209.0 343.0 C211.2 347.7 211.5 346.3 213.0 347.0 C214.5 347.7 216.2 348.0 218.0 347.0 C219.8 346.0 221.2 346.0 224.0 341.0 C226.8 336.0 231.5 322.8 235.0 317.0 C238.5 311.2 242.5 307.5 245.0 306.0 C247.5 304.5 248.2 306.7 250.0 308.0 C251.8 309.3 253.3 312.5 256.0 314.0 C258.7 315.5 262.0 316.7 266.0 317.0 C270.0 317.3 276.3 316.8 280.0 316.0 C283.7 315.2 281.7 317.8 288.0 312.0 C294.3 306.2 312.7 286.7 318.0 281.0 C323.3 275.3 319.7 279.5 320.0 278.0 C320.3 276.5 320.0 273.0 320.0 272.0"/><circle style="--d:1.50s" cx="273.2" cy="157.2" r="7.5"/><circle style="--d:1.62s" cx="271.7" cy="210.5" r="3.9"/></svg></figcaption>
   </figure>
 </section>
@@ -214,6 +215,6 @@
 </main>
 <footer class="foot"><span>© 2026 Achraf Bouhmady</span><span>made in Rabat</span></footer>
 
-<script src="main.js?v=20"></script>
+<script src="main.js?v=21"></script>
 </body>
 </html>
